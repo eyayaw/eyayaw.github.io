@@ -35,15 +35,8 @@ pre, code, .sourceCode {
 }
 
 /* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, footer.footer, .nav-footer, #quarto-appendix.default {
+#quarto-header > nav, footer.footer, .nav-footer {
   background-color: var(--color-ivory-medium);
-}
-
-#footnotes {
-  background-color: var(--color-ivory-dark);
-  padding: 1rem 1.25rem;
-  border-radius: 6px;
-  font-size: 0.9em;
 }
 
 /* small inline brand logos (R, Python, DuckDB) used in text and the footer */
@@ -277,6 +270,96 @@ pre, code, .sourceCode {
 .post-tags a::first-letter {
   font-weight: 700;
   letter-spacing: 0.07em;
+}
+
+.post main > p, .post section > p {
+  line-height: 1.65;
+}
+
+.post section > h1 { font-size: 1.5rem; }
+.post section > h2 { font-size: 1.3rem; border: 0; padding: 0; }
+.post section > h3 { font-size: 1.1rem; }
+
+.post :is(h1, h2, h3, #TOC) code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+
+.post #TOC {
+  margin-top: 0.75rem;
+}
+
+.post #TOC .nav-link:is(.active, :hover) {
+  color: var(--color-clay-dark) !important;
+  border-color: currentColor;
+}
+
+.post :is(p, li, td) code:not(pre code) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: inherit;
+  background: var(--color-ivory-medium);
+}
+
+.post div.sourceCode {
+  background: var(--color-ivory-medium);
+  border: 0;
+}
+
+.post .code-fold summary {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.post .code-fold div.sourceCode {
+  margin-top: 0.4rem;
+}
+
+.post .columns {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.post .column {
+  flex: 1 1 22rem;
+  min-width: 0;
+}
+
+.post .quarto-layout-cell {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.post .nav-tabs {
+  --bs-nav-link-color: var(--color-clay-dark);
+  --bs-nav-link-hover-color: var(--color-clay);
+}
+
+.post .tab-pane {
+  overflow-x: auto;
+}
+
+.post .tab-pane > table {
+  font-size: 0.9rem;
+  width: max-content;
+}
+
+.post .tab-pane td {
+  max-width: 22rem;
+}
+
+.post #quarto-appendix.default {
+  background: none;
+  border: 0;
+  padding-top: 0;
+}
+
+.post #footnotes li + li {
+  margin-top: 0.45rem;
 }
 
 /* ── Research ───────────────────────────────────────────────────────────── */
