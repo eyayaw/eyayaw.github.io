@@ -11,6 +11,16 @@ uv run python -m unittest tests/test_*.py
 `new.py` drops a `draft: true` skeleton at `<section>/<slug>/index.qmd`, flip it for publish.
 For a talk, pass the day you gave it with `--date`.
 
+## Where to change things
+
+- `index.qmd` sets how many recent posts to show. `recent-posts.ejs` lays out each row.
+- `blog.qmd` controls the archive, category filters, and RSS feed.
+- `posts/_metadata.yml` sets the defaults for all posts. Add `date-modified: "YYYY-MM-DD"`
+  to a post to show both dates. `_templates/title-block.html` links hashtags to the blog.
+- `styles.css` sets the colors, type, and spacing. `layout.scss` uses Quarto’s grid and breakpoints.
+
+Run `quarto preview` to check a change locally. Run `quarto render` to rebuild the whole site.
+
 ## Stuff I may forget
 
 Don't rename a post directory once it's live. The slug is the URL *and* the
