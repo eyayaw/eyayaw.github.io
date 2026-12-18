@@ -1,23 +1,25 @@
-# options specified here will apply to all posts in this folder
 repo-actions: true
+body-classes: post
+date-format: MMM D, YYYY
 title-block-banner: false
+# Quarto can send tags back to Recent Posts. Only the blog has category filters.
+template-partials:
+  - ../_templates/title-block.html
 smooth-scroll: true
+language:
+  title-block-modified: Updated
 author:
-  - name: Eyayaw Beze
-    url: "{{< var github >}}"
-    # affiliation: "{{< var ude-name >}}"
-    # affiliation-url: "{{< var ude-url >}}"
+  name: Eyayaw Beze
+  url: "{{< var github >}}"
+  # affiliation: "{{< var ude-name >}}"
+  # affiliation-url: "{{< var ude-url >}}"
 citation: false
 toc: true
 toc-title: Contents
-# highlight-style: atom-one
 code-tools: false
 code-copy: true
 code-fold: true
 code-overflow: wrap
-#code-block-bg: false
-# freeze computational output
-# (see https://quarto.org/docs/projects/code-execution.html#freeze)
 freeze: auto
 comments:
   giscus:

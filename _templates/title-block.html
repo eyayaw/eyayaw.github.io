@@ -1,0 +1,18 @@
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="quarto-title">
+    <h1 class="title">$title$</h1>
+    $if(subtitle)$<p class="subtitle lead">$subtitle$</p>$endif$
+  </div>
+  $if(hide-description)$
+  $elseif(description)$
+  <div class="description">$description$</div>
+  $endif$
+  $title-metadata.html()$
+  $if(categories)$
+  <nav class="post-tags" aria-label="Categories">
+    $for(categories)$
+    <a href="/blog.html#category=$categories$">#$categories$</a>
+    $endfor$
+  </nav>
+  $endif$
+</header>

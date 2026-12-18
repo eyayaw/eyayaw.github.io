@@ -196,6 +196,89 @@ pre, code, .sourceCode {
   font-size: 0.9rem;
 }
 
+/* ── Blog posts ─────────────────────────────────────────────────────────── */
+.post #title-block-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.4rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--color-ivory-dark);
+}
+
+.post #title-block-header > div:not(.quarto-title-meta) {
+  flex-basis: 100%;
+}
+
+.post h1.title {
+  font-size: clamp(1.5rem, 4vw, 1.9rem);
+  letter-spacing: -0.02em;
+}
+
+.post #title-block-header .description {
+  color: var(--color-muted);
+  text-wrap: pretty;
+  margin-bottom: 0.25rem;
+}
+
+.post #title-block-header.default :is(.quarto-title-meta, .quarto-title-meta-author) {
+  --byline-gap: 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem var(--byline-gap);
+  overflow: clip;
+  overflow-clip-margin: 0.2rem;
+}
+
+.post .quarto-title-meta {
+  margin-right: auto;
+}
+
+.post :is(.quarto-title-meta, .quarto-title-meta-author) > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  position: relative;
+}
+
+/* A separator in the gap is clipped when its field starts a new line. */
+.post :is(.quarto-title-meta, .quarto-title-meta-author) > div::before {
+  content: "·";
+  position: absolute;
+  left: calc(var(--byline-gap) / -2);
+  transform: translateX(-50%);
+  color: var(--color-muted);
+}
+
+/* Label both dates only when a post has an update. */
+.post .quarto-title-meta-author > .quarto-title-meta-heading,
+.post .quarto-title-meta > div:not(:has(.date, .date-modified, .doi)) .quarto-title-meta-heading,
+.post .quarto-title-meta:not(:has(.date-modified)) > div:has(.date) .quarto-title-meta-heading {
+  display: none;
+}
+
+.post #title-block-header.default .quarto-title-meta-heading {
+  margin-top: 0;
+  font-size: 0.8rem;
+  text-transform: none;
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.post-tags a::first-letter {
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+
 /* ── Research ───────────────────────────────────────────────────────────── */
 .research .quarto-title {
   display: flex;
