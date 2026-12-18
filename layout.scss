@@ -1,6 +1,28 @@
 /*-- scss:rules --*/
 
 @include media-breakpoint-down(md) {
+  body.blog, body.post {
+    padding-inline: 0;
+  }
+
+  .blog .quarto-post .thumbnail {
+    max-width: 10rem;
+    margin-top: 0.25rem;
+  }
+
+  // Quarto hides the sidebar on phones. Keep its RSS link below the posts.
+  .blog #quarto-margin-sidebar {
+    display: contents;
+
+    .quarto-listing-category-title, .quarto-listing-category {
+      display: none;
+    }
+
+    .quarto-margin-footer {
+      grid-area: content-bottom / body-content-start / page-bottom / body-content-end;
+    }
+  }
+
   .nav-footer-right, .nav-footer-center {
     margin-block: 0;
   }

@@ -124,6 +124,78 @@ pre, code, .sourceCode {
   padding: 0;
 }
 
+.blog .quarto-post {
+  gap: 0.25rem 1.15rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.blog .quarto-post .metadata {
+  flex: none;
+  order: 0;
+  white-space: nowrap;
+  padding: 0;
+}
+
+.blog .quarto-post .body {
+  flex: 1;
+}
+
+.blog .listing-title {
+  font-size: 1.15rem;
+}
+
+.blog .listing-title a {
+  color: var(--color-clay-dark);
+}
+
+.blog .listing-title a:hover {
+  text-decoration: underline;
+}
+
+.blog .quarto-post .listing-description {
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0;
+}
+
+.blog .listing-description p {
+  margin: 0;
+}
+
+.blog .quarto-post .thumbnail {
+  flex-basis: 24%;
+}
+
+.blog .thumbnail:not(:has(img)) {
+  display: none;
+}
+
+.blog .quarto-post .thumbnail img {
+  margin-top: 0;
+}
+
+.blog .quarto-listing-category-title {
+  margin-top: 1rem;
+}
+
+.blog .category {
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+.blog .category.active {
+  color: var(--color-clay-dark);
+}
+
+.blog .quarto-category-count {
+  display: none;
+}
+
+.blog .quarto-margin-footer {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
 /* ── Research ───────────────────────────────────────────────────────────── */
 .research .quarto-title {
   display: flex;

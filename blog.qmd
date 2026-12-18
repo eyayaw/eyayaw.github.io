@@ -1,10 +1,13 @@
 ---
+body-classes: blog
 listing:
   contents: posts
   sort: "date desc"
   type: default
+  fields: [date, title, description, image]
+  date-format: MMM DD, YYYY
   categories: true
   feed: true
-page-layout: full
 title-block-banner: true
+margin-footer: '[<i class="bi bi-rss" aria-hidden="true"></i> RSS](blog.xml)'
 ---
