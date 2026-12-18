@@ -36,10 +36,8 @@ div.sourceCode {
 }
 
 div.sourceCode pre.sourceCode {
-    margin: 0;
     padding: 0.75rem 1rem;
     background-color: var(--color-ivory-medium);
-    border: 0;
     border-radius: 4px;
     line-height: 1.55;
     tab-size: 4;
@@ -112,17 +110,13 @@ pre.sourceCode span.ot {
 /* ── Labels: lowercase, above each box. The script in `_metadata.yml` writes
    the normalized language name into data-lang at load; the label stays hidden
    until then, so with JS off there's no empty gap (just no label). ────────── */
-.compare div.sourceCode::before {
+.compare div.sourceCode[data-lang]::before {
     content: attr(data-lang);
     display: block;
     margin-bottom: 0.4rem;
-    font-family: "IBM Plex Mono", monospace;
     font-size: 0.75rem;
     text-align: center;
     color: var(--til-muted);
-}
-.compare div.sourceCode:not([data-lang])::before {
-    display: none;
 }
 
 /* the label sits at the top of quarto's copy-button scaffold (which is
