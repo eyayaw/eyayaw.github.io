@@ -1,0 +1,36 @@
+/*-- scss:rules --*/
+
+@include media-breakpoint-down(md) {
+  .nav-footer-right, .nav-footer-center {
+    margin-block: 0;
+  }
+
+  // Quarto inserts a nonbreaking space here, plus repository links on posts.
+  .nav-footer-center:not(:has(*)) {
+    display: none;
+  }
+}
+
+// Use the same columns as Quarto's article layout, including the sidebar when present.
+@include media-breakpoint-up(lg) {
+  #quarto-header > nav, footer.footer {
+    @include page-columns-default-wide();
+
+    .fullcontent & {
+      @include page-columns-fullcontent-wide();
+    }
+  }
+
+  #quarto-header > nav {
+    padding-inline: var(--page-padding);
+  }
+
+  #quarto-header .navbar-container, footer.footer .nav-footer {
+    grid-column: body-content-start / page-end;
+    padding-inline: 0;
+
+    .fullcontent & {
+      grid-column-end: body-content-end;
+    }
+  }
+}

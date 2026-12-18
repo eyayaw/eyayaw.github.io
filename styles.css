@@ -1,21 +1,23 @@
-/* ── Color tokens (from anthropic's palette) ───── */
+/* ── Base ───────────────────────────────────────────────────────────────── */
 :root {
-    --color-clay: #d97757;
-    --color-ivory-dark: #e8e6dc;
-    --color-ivory-light: #faf9f5;
-    --color-ivory-medium: #f0eee6;
+  --color-clay: #d97757;
+  --color-clay-dark: #a8512f;
+  --color-ivory-dark: #e8e6dc;
+  --color-ivory-light: #faf9f5;
+  --color-ivory-medium: #f0eee6;
+  --color-muted: #555;
+  --font-mono: "IBM Plex Mono", monospace;
 }
 
-/* ── Base ───────────────────────────────────────────────────────────────── */
 body {
+  --page-padding: 20px;
   font-family: Inter, sans-serif;
   background-color: var(--color-ivory-light);
-  padding: 20px;
-  line-height: 1.5;
+  padding: var(--page-padding);
 }
 
 a {
-  color: #a8512f; /* deep clay; passes WCAG AA on the ivory background */
+  color: var(--color-clay-dark);
   text-decoration: none;
 }
 
@@ -24,20 +26,16 @@ a:hover {
   text-decoration: underline;
 }
 
-summary {
-  cursor: pointer;
-}
-
 .navbar .nav-link.active {
-  color: #a8512f;
+  color: var(--color-clay-dark);
 }
 
 pre, code, .sourceCode {
-  font-family: "IBM Plex Mono", monospace;
+  font-family: var(--font-mono);
 }
 
 /* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, .nav-footer, #quarto-appendix.default {
+#quarto-header > nav, footer.footer, .nav-footer, #quarto-appendix.default {
   background-color: var(--color-ivory-medium);
 }
 
@@ -64,7 +62,6 @@ pre, code, .sourceCode {
   padding: 1px 10px;
   background-color: #2c3e50;
   color: white;
-  text-decoration: none;
   border-radius: 5px;
   margin: 10px 0;
   transition: background-color 0.3s ease;
@@ -181,7 +178,7 @@ pre, code, .sourceCode {
 }
 
 .pronunciation {
-  color: #555;
+  color: var(--color-muted);
   font-size: 0.9em;
 }
 
@@ -207,6 +204,6 @@ pre, code, .sourceCode {
 .location-caption {
   text-align: center;
   font-size: 0.85em;
-  color: #555;
+  color: var(--color-muted);
   margin-top: 0.5rem;
 }
