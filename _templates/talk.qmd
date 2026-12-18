@@ -2,8 +2,6 @@
 title: ${TITLE}
 description: ""
 date: "${DATE}"
-language:
-  title-block-published: "Talk given"
 categories: [talk]
 draft: true
 ---

@@ -2,8 +2,6 @@
 title: "Reproducible research workflows"
 description: "Slides from a talk at AMS Institute on research workflows: project organization, version control, dependency management, and literate programming"
 date: "2026-01-29"
-language:
-  title-block-published: "Talk given"
 categories: [talk, r, python]
 ---
 

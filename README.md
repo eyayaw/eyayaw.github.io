@@ -9,7 +9,7 @@ uv run python -m unittest tests/test_*.py
 ```
 
 `new.py` drops a `draft: true` skeleton at `<section>/<slug>/index.qmd`, flip it for publish.
-A talk is a post: pass `--date` as the day it was given, which the title block labels "Talk given".
+For a talk, pass the day you gave it with `--date`.
 
 ## Stuff I may forget
 
