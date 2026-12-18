@@ -1,4 +1,5 @@
 # options specified here will apply to all posts in this folder
+repo-actions: true
 title-block-banner: false
 smooth-scroll: true
 author:
