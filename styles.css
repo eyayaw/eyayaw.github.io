@@ -147,35 +147,33 @@ pre, code, .sourceCode {
   margin-right: 0.5rem;
 }
 
-/* ── Homepage: research projects ────────────────────────────────────────── */
-.research-project {
+/* ── Research ───────────────────────────────────────────────────────────── */
+.research .quarto-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.research .subtitle {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.research .level2 {
   margin-bottom: 1.8rem;
   padding-left: 1rem;
   border-left: 3px solid var(--color-clay);
 }
 
-/* research.qmd entries reuse the card; tame the heading inside it */
-.research-project h3 {
+.research h2 {
   margin-top: 0;
   font-size: 1.25rem;
+  border: none;
+  padding: 0;
 }
 
-.research-project p {
-  margin: 0 0 0.5rem;
-}
-
-.research-project p:last-child {
-  margin-bottom: 0;
-}
-
-.research-title {
-  font-weight: bold;
-  display: block;
-}
-
-.research-summary {
-  font-size: 0.9em;
-  color: #555;
+.research h2 + p {
+  margin-bottom: 0.5rem;
 }
 
 /* ── About page ─────────────────────────────────────────────────────────── */
