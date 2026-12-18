@@ -45,12 +45,6 @@ website:
   page-footer:
     left: >-
       <span>© {{< var year >}} Eyayaw Beze | እያያው ተካ</span>
-    center: >-
-      [<i class="bi bi-github" aria-hidden="true"></i>]({{< var github >}}){aria-label="GitHub"}
-      [<i class="bi bi-linkedin" aria-hidden="true"></i>]({{< var linkedin >}}){aria-label="LinkedIn"}
-      [<i class="bi bi-twitter" aria-hidden="true"></i>]({{< var twitter >}}){aria-label="Twitter"}
-      [<i class="bi bi-mastodon" aria-hidden="true"></i>]({{< var mastodon >}}){aria-label="Mastodon"}
-      [<i class="bi bi-bluesky" aria-hidden="true"></i>]({{< var bluesky >}}){aria-label="Bluesky"}
     right: >-
       <span>Made with ❤️ + <a href="https://r-project.org" aria-label="R project"><img src="/img/icons/r.svg" alt="R" class="inline-icon"/></a> + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt="" width="16" height="16"/> Quarto</a></span>
 
