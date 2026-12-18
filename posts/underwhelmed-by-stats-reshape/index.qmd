@@ -5,6 +5,7 @@ date: "2025-08-12"
 categories: [r, base-r, tidyverse, rdatatable, duckdb]
 engine: knitr
 execute:
+  freeze: true
   echo: true
 code-fold: true
 ---

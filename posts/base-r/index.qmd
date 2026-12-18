@@ -5,6 +5,7 @@ date: "2025-04-07"
 categories: [r, base-r]
 engine: knitr
 execute:
+  freeze: true
   echo: true
 image: base-r.svg
 image-alt: "A diagram splitting base R's 14 packages into three columns, core, default, and other, under the formula base R = {base} + {default} + {other}"
