@@ -40,33 +40,6 @@ listing:
 :::
 
 
-## Research Projects
-
-::: {.research-project}
-[Testing the Gradient Predictions of the Monocentric City Model in Addis Ababa]{.research-title}
-
-[SSRN Pre-print]({{< var paper-addis >}}) | [Code]({{< var code-addis >}})
-
-[New empirical evidence confirming key predictions of the monocentric city model in a developing country context using real estate data from Addis Ababa.]{.research-summary}
-:::
-
-::: {.research-project}
-[The impact of COVID-19 on real estate markets in Germany]{.research-title}
-
-[German Economic Review]({{< var paper-covid >}}) | [Code]({{< var code-covid >}})
-
-[Examines the impact of the COVID-19 pandemic on the German housing market, finding minimal changes in house rents and prices in favor of suburban areas and attributing differences from the US "donut effect" to cultural and structural factors.]{.research-summary}
-:::
-
-::: {.research-project}
-[Geographic Constraints and the Housing Supply Elasticity in Germany]{.research-title}
-
-[Ruhr Economic Papers #1003]({{< var paper-elasticity >}}) | [Code]({{< var code-elasticity >}})
-
-[Estimates the price elasticity of housing supply and the impact of geographic constraints in Germany from 2008-2019 using the Bartik instrument. The housing supply is, on average, inelastic, about 0.23 across counties, with highly (land) developed counties showing lower elasticity.]{.research-summary}
-:::
-
-
 ## Quick Links
 
 ::: {.quick-links-list}
