@@ -14,13 +14,14 @@ execute:
 date-format: MMM DD, YYYY
 language:
   title-block-modified: Updated
+repo-actions: false
 
 website:
   title: Eyayaw Beze
   description: "Eyayaw Beze's personal website"
   site-url: https://eyayaw.github.io/
   repo-url: https://github.com/eyayaw/eyayaw.github.io
-  repo-actions: [source, edit, issue]
+  repo-actions: [source, edit]
   twitter-card:
     creator: "@eyayaw"
     card-style: summary_large_image

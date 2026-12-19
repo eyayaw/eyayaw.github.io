@@ -196,6 +196,48 @@ footer.footer .nav-footer {
   }
 }
 
+/* Articles */
+.post #title-block-header {
+  padding-bottom: 1rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.byline, .post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.875rem;
+}
+
+.byline {
+  margin-top: 0.5rem;
+}
+
+.post-tags span, .site-credit .bi-heart-fill {
+  color: var(--bs-link-hover-color);
+  font-weight: bold;
+}
+
+.post section > h2, .research h2, .about-heading h2 {
+  padding: 0;
+  border: none;
+}
+
+div.callout.callout-style-default > .callout-header {
+  background: var(--bs-tertiary-bg);
+  color: var(--bs-heading-color);
+  opacity: 1;
+}
+
+.quarto-dark .callout-icon-container {
+  filter: grayscale(1) brightness(2);
+}
+
+.post #footnotes li:target, .table thead th {
+  background: var(--bs-tertiary-bg);
+}
+
 /* Research and About */
 .research .quarto-title, .about-heading {
   display: flex;

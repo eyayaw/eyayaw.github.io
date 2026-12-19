@@ -1,0 +1,28 @@
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="quarto-title">
+    <h1 class="title">$title$</h1>
+    $if(subtitle)$<p class="subtitle lead">$subtitle$</p>$endif$
+  </div>
+  $if(hide-description)$
+  $elseif(description)$
+  <div class="description">$description$</div>
+  $endif$
+  <div class="byline">
+    $for(by-author)$
+    <span>$_title-meta-author.html()$$for(by-author.affiliations)$, $it.name$$endfor$</span>
+    $endfor$
+    $if(date)$
+    <span>$if(date-modified)$$labels.published$ $endif$<span class="date">$date$</span></span>
+    $endif$
+    $if(date-modified)$
+    <span>$labels.modified$ <span class="date">$date-modified$</span></span>
+    $endif$
+    $if(categories)$
+    <nav class="post-tags" aria-label="Categories">
+      $for(categories)$
+      <a href="$category-archive$#category=$categories$"><span>#</span>$categories$</a>
+      $endfor$
+    </nav>
+    $endif$
+  </div>
+</header>
