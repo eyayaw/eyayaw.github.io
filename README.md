@@ -3,13 +3,12 @@
 [eyayaw.github.io](https://eyayaw.github.io), built with [Quarto](https://quarto.org/).
 
 ```sh
-uv run scripts/new.py post "<TITLE>" # kinds: post,package,talk,til; --help for flags
+uv run scripts/new.py post "<TITLE>" # kinds: post,package,til; --help for flags
 uv run scripts/check_posts.py # frontmatter + categories
 uv run python -m unittest tests/test_*.py
 ```
 
 `new.py` drops a `draft: true` skeleton at `<section>/<slug>/index.qmd`, flip it for publish.
-For a talk, pass the day you gave it with `--date`.
 
 ## Where to change things
 
