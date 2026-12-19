@@ -1,0 +1,52 @@
+/* Each fenced block in .compare gets one column. Use .column-page-right for wide rows. */
+.compare {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, max-content);
+  justify-content: start;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+@media (max-width: 991.98px) {
+  .compare:has(> :nth-child(3)) {
+    grid-auto-flow: row;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .compare {
+    grid-auto-flow: row;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.compare > *, .compare div.sourceCode {
+  min-width: 0;
+  margin: 0;
+  background: none;
+}
+
+.compare pre.sourceCode {
+  background: var(--bs-tertiary-bg);
+}
+
+/* _metadata.yml sets data-lang from the code block's language. */
+.compare div.sourceCode[data-lang]::before {
+  content: attr(data-lang);
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--bs-secondary-color);
+}
+
+.compare .code-copy-button {
+  margin-top: 0;
+}
+
+.til-note {
+  font-size: 0.875rem;
+  color: var(--bs-secondary-color);
+}
