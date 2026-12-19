@@ -1,0 +1,33 @@
+---
+title: Projects
+---
+
+## Packages
+
+[jobrake]({{< var github >}}/jobrake)
+:   Python package and CLI for collecting job postings from multiple sites in one format
+
+## Data and analysis
+
+[cleaning-RWI-GEO-RED]({{< var github >}}/cleaning-RWI-GEO-RED)
+:   Scripts for cleaning, tidying, and hedonic model estimation for [Immoscout24/RWI-GEO-RED](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz/data-sets/rwi-geo-red/x-real-estate-data-and-price-indices) real estate data
+
+[ethio-data-archive]({{< var github >}}/ethio-data-archive)
+:   Data collection efforts on a myriad of topics in Ethiopia
+
+[random-viz]({{< var github >}}/random-viz)
+:   A visualization project to explore trends and patterns
+
+## Social media data
+
+[ethio-youtube-channels]({{< var github >}}/ethio-youtube-channels)
+:   Daily YouTube stats for selected Ethiopian channels
+
+[facebook-data]({{< var github >}}/facebook-data)
+:   Extracting data from Facebook using an Apify actor | [Shiny App](https://eyayaw.shinyapps.io/fb-post-analyzer/)
+
+[twitter-data]({{< var github >}}/twitter-data)
+:   Extracting Twitter data using an Apify actor
+
+[telegram-data]({{< var github >}}/telegram-data)
+:   Extracting Telegram data using the telegram API

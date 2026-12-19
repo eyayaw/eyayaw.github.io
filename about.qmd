@@ -15,7 +15,11 @@ Hi there, this is Eyayaw Beze (እያያው ተካ).
 
 :::
 
-## About Me {.bio-section}
+::: about-heading
+## About Me
+
+[CV](cv.qmd)
+:::
 
 ::: bio-text
 I grew up in a small village called Shumshuha (ሹምሹሃ) (aka Lalibela
@@ -43,7 +47,7 @@ I did my Ph.D. in Urban Economics at [RGS
 Econ](https://www.rgs-econ.org/), based at the [University of
 Duisburg-Essen]({{< var ude-url >}}). See my [CV](cv.qmd) for the details.
 
-Drop me a message through one of the [socials](index.qmd#quick-links). I would be happy to grab a coffee or a beer (Pils oder Blonde?), if you're around town.
-
 I love data generation, through web scraping, api hacking, etc. If you want to collaborate on a project, feel free to reach out.
+
+I would be happy to grab a coffee or a beer (Pils oder Blonde?) if you're around town.
 :::

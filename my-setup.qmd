@@ -1,9 +1,7 @@
 ---
 title: "My Setup"
 description: "_Apps and tools I lovingly use!_"
-format:
-  html:
-    toc: true
+toc: true
 ---
 
 This page documents my dev/academic setup. For the apps and tools I currently use, I also provide alternatives that I've used previously or am familiar with.

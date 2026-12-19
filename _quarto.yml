@@ -1,6 +1,5 @@
 project:
   type: website
-  output-dir: _site
   preview:
     port: 4243
   render:
@@ -8,14 +7,22 @@ project:
     - "posts/**/*.qmd"
     - "til/**/*.qmd"
     - "!drafts/"
+
+execute:
+  freeze: auto
+
+date-format: MMM DD, YYYY
+language:
+  title-block-modified: Updated
+repo-actions: false
+
 website:
   title: Eyayaw Beze
   description: "Eyayaw Beze's personal website"
   site-url: https://eyayaw.github.io/
   repo-url: https://github.com/eyayaw/eyayaw.github.io
-  repo-actions: [source, edit, issue]
+  repo-actions: [source, edit]
   twitter-card:
-    title: Eyayaw
     creator: "@eyayaw"
     card-style: summary_large_image
     site: "@eyayaw"
@@ -24,38 +31,45 @@ website:
   google-analytics: "G-0MBR68SHL8"
   navbar:
     title: eyayaw
-    background: light
     left:
-      - text: about
-        href: about.qmd
       - text: research
         href: research.qmd
-    right:
+      - text: projects
+        href: projects.qmd
       - text: blog
         href: blog.qmd
-      - text: til
-        href: til.qmd
-      - text: my setup
+      - text: setup
         href: my-setup.qmd
+      - text: about
+        href: about.qmd
+    tools:
       - icon: github
+        aria-label: GitHub
         href: "{{< var github >}}"
   page-footer:
     left: >-
-      <span>© {{< var year >}} Eyayaw Beze | እያያው ተካ</span>
+      <span>© {{< var year >}} Eyayaw Beze · <span lang="am">እያያው ተካ</span></span>
     center: >-
-      [<i class="bi bi-github" aria-hidden="true"></i>]({{< var github >}}){aria-label="GitHub"}
-      [<i class="bi bi-linkedin" aria-hidden="true"></i>]({{< var linkedin >}}){aria-label="LinkedIn"}
-      [<i class="bi bi-twitter" aria-hidden="true"></i>]({{< var twitter >}}){aria-label="Twitter"}
-      [<i class="bi bi-mastodon" aria-hidden="true"></i>]({{< var mastodon >}}){aria-label="Mastodon"}
-      [<i class="bi bi-bluesky" aria-hidden="true"></i>]({{< var bluesky >}}){aria-label="Bluesky"}
+      []({{< var linkedin >}}){.bi .bi-linkedin aria-label="LinkedIn"}
+      []({{< var twitter >}}){.bi .bi-twitter aria-label="Twitter"}
+      []({{< var mastodon >}}){.bi .bi-mastodon aria-label="Mastodon"}
+      []({{< var bluesky >}}){.bi .bi-bluesky aria-label="Bluesky"}
     right: >-
-      <span>Made with ❤️ + <a href="https://r-project.org" aria-label="R project"><img src="/img/icons/r.svg" alt="R" class="inline-icon"/></a> + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt="" width="16" height="16"/> Quarto</a></span>
+      <span class="site-credit">Made with <i class="bi bi-heart-fill" role="img" aria-label="love"></i>
+      + <a href="https://r-project.org"><img src="/img/icons/r.svg" alt="R"></a>
+      + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt=""> Quarto</a></span>
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, layout.scss, juniper.scss]
+      dark: [cosmo, layout.scss, sage.scss]
+    respect-user-color-scheme: true
     css: styles.css
-    toc: false
+    toc-title: Contents
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
     include-in-header:
       - text: >-
           <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -1,54 +1,137 @@
-/* ── Color tokens (from anthropic's palette) ───── */
-:root {
-    --color-clay: #d97757;
-    --color-ivory-dark: #e8e6dc;
-    --color-ivory-light: #faf9f5;
-    --color-ivory-medium: #f0eee6;
+/* Type and links */
+h1.title, .profile h1, main h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: normal;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
-/* ── Base ───────────────────────────────────────────────────────────────── */
-body {
-  font-family: Inter, sans-serif;
-  background-color: var(--color-ivory-light);
-  padding: 20px;
-  line-height: 1.5;
+#quarto-header .nav-link, .profile p, .blog .category,
+.blog .listing-description, .byline, .pronunciation, .location-caption {
+  font-size: 0.875rem;
 }
 
 a {
-  color: #a8512f; /* deep clay; passes WCAG AA on the ivory background */
+  text-underline-offset: 0.18em;
+}
+
+main p a:not(.footnote-ref, .footnote-back, .btn), main dd a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+}
+
+mark {
+  color: var(--bs-heading-color);
+}
+
+main blockquote, #footnotes, .byline, .pronunciation, .location-caption,
+.post #title-block-header .description {
+  color: var(--bs-secondary-color);
+}
+
+main blockquote, #footnotes, main code, #TOC code {
+  overflow-wrap: anywhere;
+}
+
+/* Navigation */
+#quarto-header > nav {
+  --bs-link-hover-color: inherit;
+  --bs-border-color: inherit;
+  padding-block: 0.42rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.navbar-title {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  letter-spacing: -0.052em;
+}
+
+/* Draw ። even without an Ethiopic font. */
+.navbar-title::after {
+  content: "";
+  display: inline-block;
+  vertical-align: 0.35em;
+  width: 0.16em;
+  height: 0.16em;
+  margin-inline: 0.22em 0.26em;
+  color: var(--bs-link-hover-color);
+  background: currentColor;
+  border-radius: 35%;
+  box-shadow: 0.26em 0, 0 0.26em, 0.26em 0.26em;
+}
+
+.navbar .nav-link:is(.active, :hover) .menu-text,
+:is(.blog, .post) .navbar a[href$="/blog.html"] .menu-text {
+  text-decoration: underline 2px var(--bs-link-hover-color);
+  text-underline-offset: 0.47em;
+}
+
+.navbar a:hover, .archive-nav a:hover {
   text-decoration: none;
 }
 
-a:hover {
-  color: var(--color-clay);
-  text-decoration: underline;
+footer.footer .nav-footer {
+  align-items: center;
+  border-top: 1px solid var(--bs-border-color);
 }
 
-summary {
-  cursor: pointer;
+.nav-footer, .nav-footer a {
+  color: var(--bs-secondary-color);
 }
 
-.navbar .nav-link.active {
-  color: #a8512f;
+.nav-footer > div {
+  margin-block: 0;
 }
 
-pre, code, .sourceCode {
-  font-family: "IBM Plex Mono", monospace;
+.nav-footer-center > p {
+  display: flex;
+  justify-content: center;
+  font-size: 1rem;
 }
 
-/* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, .nav-footer, #quarto-appendix.default {
-  background-color: var(--color-ivory-medium);
+.nav-footer-center a.bi {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  text-decoration: none;
 }
 
-#footnotes {
-  background-color: var(--color-ivory-dark);
-  padding: 1rem 1.25rem;
-  border-radius: 6px;
-  font-size: 0.9em;
+.nav-footer a:is(:hover, :focus-visible) {
+  color: var(--bs-link-color);
 }
 
-/* small inline brand logos (R, Python, DuckDB) used in text and the footer */
+.site-credit, .site-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  vertical-align: middle;
+}
+
+.site-credit img {
+  height: 1em;
+}
+
+/* Homepage */
+#title-block-header:empty {
+  display: none;
+}
+
+.profile img {
+  width: clamp(3.55rem, 15vw, 4.65rem);
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.profile h1, .profile p {
+  margin: 0;
+}
+
+.profile p, main details > summary {
+  color: var(--bs-link-color);
+}
+
 .inline-icon {
   width: 1.25rem;
   height: 1.25rem;
@@ -56,171 +139,233 @@ pre, code, .sourceCode {
 }
 
 .mufc {
-  color: #DA291C;
+  color: var(--united-red);
 }
 
-.cv-link {
-  display: inline-block;
-  padding: 1px 10px;
-  background-color: #2c3e50;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
-  margin: 10px 0;
-  transition: background-color 0.3s ease;
+.listing-date, .byline .date {
+  font: 0.8125rem var(--bs-font-monospace);
+  color: var(--bs-secondary-color);
+  white-space: nowrap;
 }
 
-.cv-link:hover {
-  background-color: #34495e;
-  color: white;
-  text-decoration: none;
-}
-
-/* ── Homepage: profile box ──────────────────────────────────────────────── */
-.profile-box {
+/* Archives */
+.archive-nav {
   display: flex;
-  gap: 16px;
-  background-color: var(--color-ivory-medium);
-  border: 1px solid var(--color-ivory-dark);
-  border-radius: 6px;
-  padding: 12px;
-  margin: 16px 0;
+  gap: clamp(0.75rem, 3vw, 1.4rem);
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
-.avatar {
-  align-self: center;
+.archive-nav a {
+  padding-block: 0.35rem 0.6rem;
+  color: var(--bs-secondary-color);
 }
 
-.avatar img {
-  max-height: 6rem;
+.archive-nav a[aria-current] {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  border-bottom: 2px solid var(--bs-link-color);
+  margin-bottom: -1px;
 }
 
-.profile-content {
-  align-self: center;
+.archive-nav a[type], .post-tags {
+  margin-left: auto;
+}
+
+.blog .quarto-post {
+  gap: 0.25rem 1rem;
+}
+
+.blog .quarto-post .metadata {
+  order: 0;
+  flex: none;
+  padding: 0;
+}
+
+.blog .quarto-post .body {
+  flex: 1;
+}
+
+.blog .listing-title {
+  font: 600 1.125rem/1.35 var(--bs-font-sans-serif);
+  letter-spacing: -0.022em;
+}
+
+.blog .listing-title a, .blog .category:is(.active, :hover) {
+  color: var(--bs-link-color);
+}
+
+.blog .listing-description p {
+  margin: 0.3rem 0 0;
+}
+
+.blog .quarto-post .thumbnail {
+  flex-basis: 24%;
+  max-width: 10rem;
+  padding-bottom: 0.5rem;
+}
+
+.blog .thumbnail:not(:has(img)), .blog .quarto-category-count {
+  display: none;
+}
+
+.blog .category:is(.active, :hover) {
+  text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+  .archive-nav {
+    margin-right: 2em;
+  }
+}
+
+/* Articles */
+.post #title-block-header {
+  padding-bottom: 1rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.byline, .post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.875rem;
+}
+
+.byline {
+  margin-top: 0.5rem;
+}
+
+.post-tags span, .site-credit .bi-heart-fill {
+  color: var(--bs-link-hover-color);
+  font-weight: bold;
+}
+
+.post section > h2, .research h2, .about-heading h2 {
+  padding: 0;
+  border: none;
+}
+
+div.callout.callout-style-default > .callout-header {
+  background: var(--bs-tertiary-bg);
+  color: var(--bs-heading-color);
+  opacity: 1;
+}
+
+.quarto-dark .callout-icon-container {
+  filter: grayscale(1) brightness(2);
+}
+
+.post #footnotes li:target, .table thead th {
+  background: var(--bs-tertiary-bg);
+}
+
+/* Code and wide outputs */
+main :not(pre) > code, #TOC code {
+  white-space: pre-wrap;
+  color: inherit;
+}
+
+main :is(h1, h2, h3, .listing-title) code {
+  padding: 0;
+  background: none;
+}
+
+div.sourceCode {
+  border: 0;
+}
+
+pre.sourceCode code span {
+  color: inherit;
+}
+
+pre.sourceCode code :is(.fu, .kw, .cf, .bu, .ex) {
+  color: var(--bs-link-color);
+}
+
+pre.sourceCode code :is(.st, .ch, .ss, .sc, .vs, .im) {
+  color: var(--code-string);
+}
+
+pre.sourceCode code :is(.dv, .at, .dt, .fl, .cn, .ot, .va) {
+  color: var(--code-value);
+}
+
+pre.sourceCode code :is(.co, .do, .an) {
+  color: var(--bs-secondary-color);
+}
+
+.post .columns {
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.post .column {
+  flex: 1 1 22rem;
   min-width: 0;
 }
 
-.profile-content p:first-of-type {
+.post .quarto-layout-cell {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.post .tab-pane {
+  overflow-x: auto;
+}
+
+.post .tab-pane > table {
+  width: max-content;
+}
+
+.post .tab-pane td {
+  max-width: min(36rem, 70vw);
+}
+
+/* Research and About */
+.research .quarto-title, .about-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.research .subtitle, .about-heading > p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.research .level2 + .level2 {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 1.4rem;
+  margin-top: 1.5rem;
+}
+
+.research h2, .about-heading h2 {
   margin-top: 0;
 }
 
-.profile-content p + p {
-  margin-top: 1rem;
+.about-heading {
+  border-bottom: 1px solid var(--bs-border-color);
+  margin-bottom: 1rem;
 }
 
-@media (max-width: 480px) {
-  .profile-box {
-    flex-direction: column;
-  }
-
-  .avatar img {
-    margin: 0 auto;
-  }
-}
-
-/* ── Homepage: lists (recent posts, hobby projects, quick links) ────────── */
-#recent-posts .quarto-listing {
-  padding-bottom: 0;
-}
-
-#recent-posts ul,
-.hobby-projects ul {
-  padding-left: 1rem;
-}
-
-#recent-posts ul > li,
-.hobby-projects li,
-.quick-links-list li {
-  margin-bottom: 0.5rem;
-}
-
-.post-date {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.85em;
-  color: #555;
-}
-
-.quick-links-list ul {
-  list-style-type: none;
-  padding-left: 0;
-}
-
-.quick-links-list i {
-  margin-right: 0.5rem;
-}
-
-/* ── Homepage: research projects ────────────────────────────────────────── */
-.research-project {
-  margin-bottom: 1.8rem;
-  padding-left: 1rem;
-  border-left: 3px solid var(--color-clay);
-}
-
-/* research.qmd entries reuse the card; tame the heading inside it */
-.research-project h3 {
-  margin-top: 0;
-  font-size: 1.25rem;
-}
-
-.research-project p {
-  margin: 0 0 0.5rem;
-}
-
-.research-project p:last-child {
-  margin-bottom: 0;
-}
-
-.research-title {
-  font-weight: bold;
-  display: block;
-}
-
-.research-summary {
-  font-size: 0.9em;
-  color: #555;
-}
-
-/* ── About page ─────────────────────────────────────────────────────────── */
-/* Mimic Jolla about theme */
 .about-image {
+  display: block;
   object-fit: cover;
   margin: 0 auto 1.5em;
   width: 15em;
   height: 15em;
-  border-radius: 50%; /* round */
-  display: block;
+  border-radius: 50%;
 }
 
-.intro-text {
+.intro-text, .location-caption {
   text-align: center;
-  margin-bottom: 2rem;
-}
-
-.pronunciation {
-  color: #555;
-  font-size: 0.9em;
-}
-
-.bio-section {
-  margin: 2rem 0;
-}
-
-.bio-text {
-  line-height: 1.6;
 }
 
 .location-image {
   width: 100%;
   max-height: 400px;
   object-fit: cover;
-  margin: 1.5rem 0;
-  border-radius: 4px;
-  border: 1px solid #e8e2bf;
-}
-
-.location-caption {
-  text-align: center;
-  font-size: 0.85em;
-  color: #555;
-  margin-top: 0.5rem;
+  margin: 1.5rem 0 0.5rem;
 }

@@ -1,0 +1,40 @@
+/*-- scss:defaults --*/
+$web-font-path: false;
+$font-family-sans-serif: Inter, sans-serif;
+$font-family-monospace: "IBM Plex Mono", monospace;
+$body-emphasis-color: $headings-color;
+$body-secondary-bg: $body-tertiary-bg;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $primary;
+$code-bg: $body-tertiary-bg;
+$code-color: $body-color;
+$code-block-bg: $code-bg;
+$line-height-base: 1.6;
+$h1-font-size: 2rem;
+$h2-font-size: 1.4rem;
+$h3-font-size: 1.125rem;
+$link-decoration: none;
+$link-hover-decoration: underline;
+
+/*-- scss:rules --*/
+// Align the header and footer with the article and its optional sidebar.
+@include media-breakpoint-up(lg) {
+  #quarto-header > nav, footer.footer {
+    @include page-columns-default-wide();
+    padding-inline: 0;
+
+    .fullcontent & {
+      @include page-columns-fullcontent-wide();
+    }
+  }
+
+  #quarto-header .navbar-container, footer.footer .nav-footer {
+    grid-column: body-content-start / page-end;
+    padding-inline: 0;
+
+    .fullcontent & {
+      grid-column-end: body-content-end;
+    }
+  }
+}

@@ -1,8 +1,8 @@
-_freeze/
 *_files/
 google*.html
 /.quarto/
 _site/
+/_freeze/site_libs/
 .DS_Store
 *.Renviron
 .RData

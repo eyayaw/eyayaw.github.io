@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$body-bg: #211d2b;
+$body-color: #e1dedb;
+$headings-color: #fcf1e0;
+$body-secondary-color: #b3afb4;
+$primary: #94cbb9;
+$link-hover-color: #eda982;
+$border-color: #47424e;
+$body-tertiary-bg: #302c39;
+$mark-bg: #65513a;
+
+/*-- scss:rules --*/
+:root {
+  color-scheme: dark;
+  --code-string: #e6c6a5;
+  --code-value: #bfd1da;
+  --united-red: #ff8986;
+}
