@@ -38,14 +38,3 @@ listing:
 
 ::: {#recent-posts}
 :::
-
-
-## Quick Links
-
-::: {.quick-links-list}
-- <i class="bi bi-github" aria-hidden="true"></i> [github.com/eyayaw]({{< var github >}})
-- <i class="bi bi-linkedin" aria-hidden="true"></i> [linkedin.com/in/eyayaw]({{< var linkedin >}})
-- <i class="bi bi-twitter" aria-hidden="true"></i> [twitter.com/eyayaw]({{< var twitter >}})
-- <i class="bi bi-mastodon" aria-hidden="true"></i> [mastodon.social/@eyayaw]({{< var mastodon >}})
-- <i class="bi bi-bluesky" aria-hidden="true"></i> [bsky.app/profile/eyayaw.bsky.social]({{< var bluesky >}})
-:::

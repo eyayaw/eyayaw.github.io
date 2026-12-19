@@ -49,15 +49,16 @@ website:
         href: "{{< var github >}}"
   page-footer:
     left: >-
-      <span>© {{< var year >}} Eyayaw Beze | እያያው ተካ</span>
+      <span>© {{< var year >}} Eyayaw Beze · <span lang="am">እያያው ተካ</span></span>
     center: >-
-      [<i class="bi bi-github" aria-hidden="true"></i>]({{< var github >}}){aria-label="GitHub"}
-      [<i class="bi bi-linkedin" aria-hidden="true"></i>]({{< var linkedin >}}){aria-label="LinkedIn"}
-      [<i class="bi bi-twitter" aria-hidden="true"></i>]({{< var twitter >}}){aria-label="Twitter"}
-      [<i class="bi bi-mastodon" aria-hidden="true"></i>]({{< var mastodon >}}){aria-label="Mastodon"}
-      [<i class="bi bi-bluesky" aria-hidden="true"></i>]({{< var bluesky >}}){aria-label="Bluesky"}
+      []({{< var linkedin >}}){.bi .bi-linkedin aria-label="LinkedIn"}
+      []({{< var twitter >}}){.bi .bi-twitter aria-label="Twitter"}
+      []({{< var mastodon >}}){.bi .bi-mastodon aria-label="Mastodon"}
+      []({{< var bluesky >}}){.bi .bi-bluesky aria-label="Bluesky"}
     right: >-
-      <span>Made with ❤️ + <a href="https://r-project.org" aria-label="R project"><img src="/img/icons/r.svg" alt="R" class="inline-icon"/></a> + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt="" width="16" height="16"/> Quarto</a></span>
+      <span class="site-credit">Made with <i class="bi bi-heart-fill" role="img" aria-label="love"></i>
+      + <a href="https://r-project.org"><img src="/img/icons/r.svg" alt="R"></a>
+      + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt=""> Quarto</a></span>
 
 format:
   html:
