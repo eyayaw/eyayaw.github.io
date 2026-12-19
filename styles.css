@@ -125,6 +125,77 @@ footer.footer .nav-footer {
   white-space: nowrap;
 }
 
+/* Archives */
+.archive-nav {
+  display: flex;
+  gap: clamp(0.75rem, 3vw, 1.4rem);
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.archive-nav a {
+  padding-block: 0.35rem 0.6rem;
+  color: var(--bs-secondary-color);
+}
+
+.archive-nav a[aria-current] {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  border-bottom: 2px solid var(--bs-link-color);
+  margin-bottom: -1px;
+}
+
+.archive-nav a[type], .post-tags {
+  margin-left: auto;
+}
+
+.blog .quarto-post {
+  gap: 0.25rem 1rem;
+}
+
+.blog .quarto-post .metadata {
+  order: 0;
+  flex: none;
+  padding: 0;
+}
+
+.blog .quarto-post .body {
+  flex: 1;
+}
+
+.blog .listing-title {
+  font: 600 1.125rem/1.35 var(--bs-font-sans-serif);
+  letter-spacing: -0.022em;
+}
+
+.blog .listing-title a, .blog .category:is(.active, :hover) {
+  color: var(--bs-link-color);
+}
+
+.blog .listing-description p {
+  margin: 0.3rem 0 0;
+}
+
+.blog .quarto-post .thumbnail {
+  flex-basis: 24%;
+  max-width: 10rem;
+  padding-bottom: 0.5rem;
+}
+
+.blog .thumbnail:not(:has(img)), .blog .quarto-category-count {
+  display: none;
+}
+
+.blog .category:is(.active, :hover) {
+  text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+  .archive-nav {
+    margin-right: 2em;
+  }
+}
+
 /* Research and About */
 .research .quarto-title, .about-heading {
   display: flex;

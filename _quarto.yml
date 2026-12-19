@@ -32,20 +32,19 @@ website:
     title: eyayaw
     background: light
     left:
-      - text: about
-        href: about.qmd
       - text: research
         href: research.qmd
       - text: projects
         href: projects.qmd
-    right:
       - text: blog
         href: blog.qmd
-      - text: til
-        href: til.qmd
-      - text: my setup
+      - text: setup
         href: my-setup.qmd
+      - text: about
+        href: about.qmd
+    tools:
       - icon: github
+        aria-label: GitHub
         href: "{{< var github >}}"
   page-footer:
     left: >-
