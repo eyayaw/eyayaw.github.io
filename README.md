@@ -17,7 +17,9 @@ uv run python -m unittest tests/test_*.py
 - `posts/_metadata.yml` and `til/_metadata.yml` set each section's defaults. Both use
   `_templates/title-block.html` to link hashtags to their own archive. Add
   `date-modified: "YYYY-MM-DD"` to a post to show both dates.
-- `styles.css` sets the colors, type, and spacing. `layout.scss` uses Quarto’s grid and breakpoints.
+- `juniper.scss` and `sage.scss` set the light and dark colors. Quarto follows the system setting
+  until the reader switches modes in the navbar.
+- `styles.css` styles both modes. `layout.scss` sets the shared defaults, grid, and breakpoints.
 
 Run `quarto preview` to check a change locally. Run `quarto render` to rebuild the whole site.
 

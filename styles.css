@@ -1,42 +1,39 @@
 /* ── Base ───────────────────────────────────────────────────────────────── */
 :root {
-  --color-clay: #d97757;
-  --color-clay-dark: #a8512f;
-  --color-ivory-dark: #e8e6dc;
-  --color-ivory-light: #faf9f5;
-  --color-ivory-medium: #f0eee6;
-  --color-muted: #555;
-  --font-mono: "IBM Plex Mono", monospace;
+  --page-padding: 20px;
 }
 
 body {
-  --page-padding: 20px;
-  font-family: Inter, sans-serif;
-  background-color: var(--color-ivory-light);
   padding: var(--page-padding);
 }
 
+::selection {
+  color: var(--bs-body-bg);
+  background: var(--bs-link-color);
+}
+
+mark {
+  color: var(--bs-heading-color);
+}
+
 a {
-  color: var(--color-clay-dark);
   text-decoration: none;
 }
 
 a:hover {
-  color: var(--color-clay);
   text-decoration: underline;
 }
 
-.navbar .nav-link.active {
-  color: var(--color-clay-dark);
-}
-
-pre, code, .sourceCode {
-  font-family: var(--font-mono);
-}
-
 /* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, footer.footer, .nav-footer {
-  background-color: var(--color-ivory-medium);
+#quarto-header > nav {
+  /* Quarto gives the navbar a separate Bootstrap color scheme. */
+  --bs-link-hover-color: inherit;
+  --bs-border-color: inherit;
+}
+
+.navbar .quarto-color-scheme-toggle {
+  min-width: 2rem;
+  min-height: 2rem;
 }
 
 footer.footer .nav-footer {
@@ -93,22 +90,22 @@ footer.footer .nav-footer {
 }
 
 .mufc {
-  color: #DA291C;
+  color: var(--united-red);
 }
 
 .cv-link {
   display: inline-block;
   padding: 1px 10px;
-  background-color: #2c3e50;
-  color: white;
+  background-color: var(--bs-link-color);
+  color: var(--bs-body-bg);
   border-radius: 5px;
   margin: 10px 0;
   transition: background-color 0.3s ease;
 }
 
 .cv-link:hover {
-  background-color: #34495e;
-  color: white;
+  background-color: var(--bs-heading-color);
+  color: var(--bs-body-bg);
   text-decoration: none;
 }
 
@@ -153,9 +150,9 @@ footer.footer .nav-footer {
 
 /* ── Post listings ──────────────────────────────────────────────────────── */
 :is(.home, .blog) .listing-date, .post :is(.date, .date-modified) {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  color: var(--color-muted);
+  font-family: var(--bs-font-monospace);
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
 }
 
 :is(.home, .blog) .listing-title code {
@@ -185,11 +182,7 @@ footer.footer .nav-footer {
 }
 
 .blog .listing-title a {
-  color: var(--color-clay-dark);
-}
-
-.blog .listing-title a:hover {
-  text-decoration: underline;
+  color: var(--bs-link-color);
 }
 
 .blog .quarto-post .listing-description {
@@ -223,7 +216,7 @@ footer.footer .nav-footer {
 }
 
 .blog .category.active {
-  color: var(--color-clay-dark);
+  color: var(--bs-link-color);
 }
 
 .blog .quarto-category-count {
@@ -243,7 +236,7 @@ footer.footer .nav-footer {
   gap: 0.4rem 1.4rem;
   padding-bottom: 1.15rem;
   margin-bottom: 1.35rem;
-  border-bottom: 1px solid var(--color-ivory-dark);
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
 .post #title-block-header > div:not(.quarto-title-meta) {
@@ -256,7 +249,7 @@ footer.footer .nav-footer {
 }
 
 .post #title-block-header .description {
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
   text-wrap: pretty;
   margin-bottom: 0.25rem;
 }
@@ -288,7 +281,7 @@ footer.footer .nav-footer {
   position: absolute;
   left: calc(var(--byline-gap) / -2);
   transform: translateX(-50%);
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
 }
 
 /* Label both dates only when a post has an update. */
@@ -302,7 +295,7 @@ footer.footer .nav-footer {
   margin-top: 0;
   font-size: 0.8rem;
   text-transform: none;
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
   opacity: 1;
 }
 
@@ -340,7 +333,7 @@ footer.footer .nav-footer {
 }
 
 .post #TOC .nav-link:is(.active, :hover) {
-  color: var(--color-clay-dark) !important;
+  color: var(--bs-link-color) !important;
   border-color: currentColor;
 }
 
@@ -348,17 +341,17 @@ footer.footer .nav-footer {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   color: inherit;
-  background: var(--color-ivory-medium);
+  background: var(--bs-tertiary-bg);
 }
 
 .post div.sourceCode {
-  background: var(--color-ivory-medium);
+  background: var(--bs-tertiary-bg);
   border: 0;
 }
 
 .post .code-fold summary {
   font-size: 0.85rem;
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
 }
 
 .post .code-fold div.sourceCode {
@@ -382,8 +375,8 @@ footer.footer .nav-footer {
 }
 
 .post .nav-tabs {
-  --bs-nav-link-color: var(--color-clay-dark);
-  --bs-nav-link-hover-color: var(--color-clay);
+  --bs-nav-link-color: var(--bs-link-color);
+  --bs-nav-link-hover-color: var(--bs-link-hover-color);
 }
 
 .post .tab-pane {
@@ -448,7 +441,7 @@ main .toc-actions li + li::before {
 .research .level2 {
   margin-bottom: 1.8rem;
   padding-left: 1rem;
-  border-left: 3px solid var(--color-clay);
+  border-left: 3px solid var(--bs-link-hover-color);
 }
 
 .research h2 {
@@ -478,7 +471,7 @@ main .toc-actions li + li::before {
 }
 
 .pronunciation {
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
   font-size: 0.9em;
 }
 
@@ -504,12 +497,12 @@ main .toc-actions li + li::before {
   object-fit: cover;
   margin: 1.5rem 0;
   border-radius: 4px;
-  border: 1px solid #e8e2bf;
+  border: 1px solid var(--bs-border-color);
 }
 
 .location-caption {
   text-align: center;
   font-size: 0.85em;
-  color: var(--color-muted);
+  color: var(--bs-secondary-color);
   margin-top: 0.5rem;
 }

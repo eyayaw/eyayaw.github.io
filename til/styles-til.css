@@ -24,10 +24,6 @@
    right after a comparison it tucks under.
 */
 
-:root {
-    --til-muted: #5f5b51; /* warm gray for labels and asides */
-}
-
 /* ── Code blocks: the pre is the box—a flat tint, no chrome ───────────── */
 div.sourceCode {
     margin: 1.25rem 0;
@@ -37,7 +33,7 @@ div.sourceCode {
 
 div.sourceCode pre.sourceCode {
     padding: 0.75rem 1rem;
-    background-color: var(--color-ivory-medium);
+    background-color: var(--bs-tertiary-bg);
     border-radius: 4px;
     line-height: 1.55;
     tab-size: 4;
@@ -56,7 +52,7 @@ pre.sourceCode span.ot {
 :not(pre) > code:not(.sourceCode) {
     padding: 0.1em 0.3em;
     border-radius: 4px;
-    background-color: var(--color-ivory-medium);
+    background-color: var(--bs-tertiary-bg);
     color: inherit;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
@@ -116,7 +112,7 @@ pre.sourceCode span.ot {
     margin-bottom: 0.4rem;
     font-size: 0.75rem;
     text-align: center;
-    color: var(--til-muted);
+    color: var(--bs-secondary-color);
 }
 
 /* the label sits at the top of quarto's copy-button scaffold (which is
@@ -130,7 +126,7 @@ pre.sourceCode span.ot {
 .til-note {
     margin: 1rem 0;
     font-size: 0.875rem;
-    color: var(--til-muted);
+    color: var(--bs-secondary-color);
 }
 
 .til-note p {

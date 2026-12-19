@@ -58,7 +58,10 @@ website:
 
 format:
   html:
-    theme: [cosmo, layout.scss]
+    theme:
+      light: [cosmo, layout.scss, juniper.scss]
+      dark: [cosmo, layout.scss, sage.scss]
+    respect-user-color-scheme: true
     css: styles.css
     toc: false
     include-in-header:

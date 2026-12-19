@@ -1,3 +1,16 @@
+/*-- scss:defaults --*/
+$web-font-path: false;
+$font-family-sans-serif: Inter, sans-serif;
+$font-family-monospace: "IBM Plex Mono", monospace;
+$body-emphasis-color: $headings-color;
+$body-secondary-bg: $body-tertiary-bg;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $primary;
+$code-bg: $body-tertiary-bg;
+$code-color: $body-color;
+$code-block-bg: $code-bg;
+
 /*-- scss:rules --*/
 
 @include media-breakpoint-down(md) {
