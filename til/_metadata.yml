@@ -1,10 +1,7 @@
-smooth-scroll: true
 author:
-  - name: Eyayaw Beze
-    url: "{{< var github >}}"
+  name: Eyayaw Beze
+  url: "{{< var github >}}"
 toc: true
-toc-title: Contents
-code-overflow: wrap
 freeze: auto
 css: styles-til.css
 # Derive each .compare block's language label from its highlight class at load:
@@ -35,5 +32,3 @@ comments:
     repo: "eyayaw/eyayaw.github.io"
     mapping: pathname
     category: Comments
-
-# These are options for all TIL posts!

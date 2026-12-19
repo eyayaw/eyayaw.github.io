@@ -3,7 +3,6 @@ title: "Setting up a new Mac"
 description: "Automating a machine from scratch with Homebrew, GNU Stow for dotfiles, and macOS defaults"
 date: "2025-04-25"
 categories: [macos, config, cli]
-number-sections: false
 image: welcome-to-mac.jpg
 image-alt: "A Philips monitor on a desk showing the macOS setup assistant's Welcome to Mac screen, lit by a BenQ screen bar"
 ---

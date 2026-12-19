@@ -5,7 +5,6 @@ date: "2022-07-31"
 categories: [meta]
 image: thumbnail.jpg
 image-alt: "An open laptop on a wooden desk beside a mug of black coffee, a notepad with a pen, and a phone"
-citation: false
 ---
 
 This is the first post in my blog. Welcome!

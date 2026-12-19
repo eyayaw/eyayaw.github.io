@@ -1,6 +1,5 @@
 project:
   type: website
-  output-dir: _site
   preview:
     port: 4243
   render:
@@ -8,6 +7,11 @@ project:
     - "posts/**/*.qmd"
     - "til/**/*.qmd"
     - "!drafts/"
+
+date-format: MMM DD, YYYY
+language:
+  title-block-modified: Updated
+
 website:
   title: Eyayaw Beze
   description: "Eyayaw Beze's personal website"
@@ -54,7 +58,10 @@ format:
   html:
     theme: cosmo
     css: styles.css
-    toc: false
+    toc-title: Contents
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
     include-in-header:
       - text: >-
           <link rel="preconnect" href="https://fonts.googleapis.com">
