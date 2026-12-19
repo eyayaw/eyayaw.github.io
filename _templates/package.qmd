@@ -7,8 +7,6 @@ image: thumbnail.png
 image-alt: ""
 draft: true
 execute:
-  freeze: true
-  echo: true
   warning: false
   message: false
 ---

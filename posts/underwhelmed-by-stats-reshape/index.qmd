@@ -3,10 +3,6 @@ title: Underwhelmed by `stats::reshape`
 description: "Base R's pivoting function is useful and underrated, and also slow and awkward next to data.table, tidyr, and DuckDB"
 date: "2025-08-12"
 categories: [r, base-r, tidyverse, rdatatable, duckdb]
-engine: knitr
-execute:
-  echo: true
-code-fold: true
 ---
 
 
@@ -180,7 +176,6 @@ melt(
 
 ```{r}
 #| label: using-tidyr-pivot-longer
-#| echo: true
 #| code-fold: show
 
 wdi_data_wide |>
@@ -195,7 +190,6 @@ wdi_data_wide |>
 ### `duckdb::unpivot`
 
 ```{bash}
-#| echo: true
 #| code-fold: show
 
 duckdb << EOF
@@ -246,7 +240,6 @@ So let's rename our `varying` columns using a special `sep` and try reshaping to
 
 ```{r}
 #| label: reshape-to-long-1
-#| echo: true
 #| code-fold: show
 
 sep = "."
@@ -287,7 +280,6 @@ That is a hell of unnatural detour for reshaping. What if we want to go along wi
 
 ```{r}
 #| label: reshape-to-long-2
-#| echo: true
 
 wdi_data_wide_long2 = wdi_data_wide |>
   reshape(
@@ -322,7 +314,6 @@ We can also play with `split` to provide a custom `sep` (`regexp`) as shown belo
 
 ```{r}
 #| label: reshape-to-long-3
-#| echo: true
 
 wdi_data_wide_long3 = wdi_data_wide |>
   reshape(
@@ -341,7 +332,6 @@ I would argue that this is a better approach (than the nicely renaming columns w
 
 ```{r}
 #| label: reshape-to-long-unbalanced
-#| echo: true
 #| error: true
 
 wdi_data_wide_unbalanced = wdi_data_wide[, setdiff(names(wdi_data_wide), "gdp_pc_ppp_2020")]

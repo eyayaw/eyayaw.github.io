@@ -4,7 +4,6 @@ author:
   # affiliation: "{{< var ude-name >}}"
   # affiliation-url: "{{< var ude-url >}}"
 toc: true
-freeze: auto
 code-fold: true
 comments:
   giscus:

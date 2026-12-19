@@ -8,6 +8,9 @@ project:
     - "til/**/*.qmd"
     - "!drafts/"
 
+execute:
+  freeze: auto
+
 date-format: MMM DD, YYYY
 language:
   title-block-modified: Updated

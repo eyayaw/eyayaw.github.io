@@ -3,9 +3,6 @@ title: "Base R"
 description: "What people actually mean by base R, and why it covers far more than the {base} package"
 date: "2025-04-07"
 categories: [r, base-r]
-engine: knitr
-execute:
-  echo: true
 image: base-r.svg
 image-alt: "A diagram splitting base R's 14 packages into three columns, core, default, and other, under the formula base R = {base} + {default} + {other}"
 ---
@@ -60,7 +57,7 @@ There are `{r} nrow(base_pkgs)` base R packages, in R `{r} r_version`. Below is 
 
 ```{r}
 #| label: base-r-pkgs-list
-#| results: asis
+#| output: asis
 
 sprintf("- %s --- %s", base_pkgs$Package, base_pkgs$Title) |>
 cat(sep = "\n")

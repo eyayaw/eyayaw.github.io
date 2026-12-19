@@ -13,8 +13,6 @@ format:
     include-after-body: assets/title-link.html
 engine: knitr
 execute:
-  freeze: true
-  echo: true
   warning: false
   message: false
 ---

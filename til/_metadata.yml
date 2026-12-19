@@ -2,7 +2,6 @@ author:
   name: Eyayaw Beze
   url: "{{< var github >}}"
 toc: true
-freeze: auto
 css: styles-til.css
 # Derive each .compare block's language label from its highlight class at load:
 # any language works, aliases normalize (py→python, sh/bash/zsh→shell), and the
