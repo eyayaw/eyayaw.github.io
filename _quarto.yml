@@ -36,6 +36,8 @@ website:
         href: about.qmd
       - text: research
         href: research.qmd
+      - text: projects
+        href: projects.qmd
     right:
       - text: blog
         href: blog.qmd

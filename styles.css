@@ -123,13 +123,11 @@ pre, code, .sourceCode {
   padding-bottom: 0;
 }
 
-#recent-posts ul,
-.hobby-projects ul {
+#recent-posts ul {
   padding-left: 1rem;
 }
 
 #recent-posts ul > li,
-.hobby-projects li,
 .quick-links-list li {
   margin-bottom: 0.5rem;
 }

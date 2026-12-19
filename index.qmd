@@ -67,20 +67,6 @@ listing:
 :::
 
 
-## Hobby Projects
-
-::: {.hobby-projects}
-- [eyayaw/cleaning-RWI-GEO-RED](https://github.com/eyayaw/cleaning-RWI-GEO-RED): Scripts for cleaning, tidying, and hedonic model estimation for [Immoscout24/RWI-GEO-RED](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz/data-sets/rwi-geo-red/x-real-estate-data-and-price-indices) real estate data
-- [eyayaw/ethio-data-archive](https://github.com/eyayaw/ethio-data-archive): Data collection efforts on a myriad of topics in Ethiopia
-- Social Media Data
-  - [eyayaw/ethio-youtube-channels](https://github.com/eyayaw/ethio-youtube-channels): Daily YouTube stats for selected Ethiopian channels
-  - [eyayaw/facebook-data](https://github.com/eyayaw/facebook-data): Extracting data from facebook using an Apify actor | [Shiny App](https://eyayaw.shinyapps.io/fb-post-analyzer/)
-  - [eyayaw/twitter-data](https://github.com/eyayaw/twitter-data): Extracting Twitter data using an Apify actor
-  - [eyayaw/telegram-data](https://github.com/eyayaw/telegram-data): Extracting Telegram data using the telegram API
-- [eyayaw/random-viz](https://github.com/eyayaw/random-viz): A visualization project to explore trends and patterns
-:::
-
-
 ## Quick Links
 
 ::: {.quick-links-list}
