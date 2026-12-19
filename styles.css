@@ -438,11 +438,13 @@ footer.footer .nav-footer {
 }
 
 .post main > p, .post section > p {
+  max-width: 76ch;
   line-height: 1.65;
+  text-wrap: pretty;
 }
 
 .post section > h1 { font-size: 1.5rem; }
-.post section > h2 { font-size: 1.3rem; border: 0; padding: 0; }
+.post section > h2 { font-size: 1.35rem; border: 0; padding: 0; }
 .post section > h3 { font-size: 1.1rem; }
 
 .post :is(h1, h2, h3, #TOC) code {
@@ -457,9 +459,35 @@ footer.footer .nav-footer {
   margin-top: 0.75rem;
 }
 
+.post #TOC .nav-link {
+  color: var(--bs-secondary-color);
+  border-color: var(--bs-border-color);
+}
+
 .post #TOC .nav-link:is(.active, :hover) {
   color: var(--bs-link-color) !important;
   border-color: currentColor;
+}
+
+div.callout.callout-style-default {
+  background: var(--bs-tertiary-bg);
+  border-color: var(--bs-border-color);
+  border-left-color: var(--bs-link-color);
+}
+
+div.callout:is(.callout-warning, .callout-important) {
+  border-left-color: var(--bs-link-hover-color);
+}
+
+div.callout.callout-style-default > .callout-header {
+  background: none;
+  color: var(--bs-link-color);
+  opacity: 1;
+  padding-top: 0.45rem;
+}
+
+.quarto-dark .callout-icon-container {
+  filter: grayscale(1) brightness(2);
 }
 
 .post :is(p, li, td) code:not(pre code) {
@@ -517,10 +545,22 @@ footer.footer .nav-footer {
   max-width: 22rem;
 }
 
-.post #quarto-appendix.default {
-  background: none;
-  border: 0;
-  padding-top: 0;
+.post #footnotes {
+  color: var(--bs-secondary-color);
+  overflow-wrap: anywhere;
+}
+
+#quarto-appendix #footnotes > ol {
+  margin-top: 0.5rem;
+  opacity: 1;
+}
+
+.footnote-back {
+  margin-left: 0.25em;
+}
+
+.post #footnotes li:target {
+  background: var(--bs-tertiary-bg);
 }
 
 .post #footnotes li + li {
