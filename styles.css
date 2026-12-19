@@ -281,7 +281,8 @@ footer.footer .nav-footer {
   color: var(--bs-secondary-color);
 }
 
-:is(.home, .blog) .listing-title code {
+main :is(h1, h2, h3, .listing-title) code {
+  color: inherit;
   background: none;
   padding: 0;
 }
@@ -450,9 +451,6 @@ footer.footer .nav-footer {
 .post :is(h1, h2, h3, #TOC) code {
   white-space: normal;
   overflow-wrap: anywhere;
-  color: inherit;
-  background: none;
-  padding: 0;
 }
 
 .post #TOC {
@@ -490,16 +488,57 @@ div.callout.callout-style-default > .callout-header {
   filter: grayscale(1) brightness(2);
 }
 
-.post :is(p, li, td) code:not(pre code) {
+/* ── Code and tables ────────────────────────────────────────────────────── */
+main :is(p, li, td) code:not(pre code, .listing-title code) {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   color: inherit;
   background: var(--bs-tertiary-bg);
+  padding: 0.06em 0.23em;
+  border-radius: 0.18em;
+  box-decoration-break: clone;
 }
 
-.post div.sourceCode {
-  background: var(--bs-tertiary-bg);
+div.sourceCode {
   border: 0;
+}
+
+pre.sourceCode {
+  line-height: 1.55;
+}
+
+pre.sourceCode code span {
+  color: inherit;
+}
+
+pre.sourceCode code :is(.fu, .kw, .cf, .bu, .ex) {
+  color: var(--bs-link-color);
+}
+
+pre.sourceCode code :is(.st, .ch, .ss, .sc, .vs, .im) {
+  color: var(--code-string);
+}
+
+pre.sourceCode code :is(.dv, .at, .dt, .fl, .cn, .ot, .va) {
+  color: var(--code-value);
+}
+
+pre.sourceCode code :is(.co, .do, .an) {
+  color: var(--bs-secondary-color);
+}
+
+.table {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+
+.table thead th {
+  background-color: var(--bs-tertiary-bg);
+  color: var(--bs-heading-color);
+}
+
+main details > summary {
+  color: var(--bs-link-color);
 }
 
 .post .code-fold summary {
@@ -542,7 +581,7 @@ div.callout.callout-style-default > .callout-header {
 }
 
 .post .tab-pane td {
-  max-width: 22rem;
+  max-width: min(36rem, 70vw);
 }
 
 .post #footnotes {
