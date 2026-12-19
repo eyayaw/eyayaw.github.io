@@ -1,0 +1,27 @@
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="quarto-title">
+    <h1 class="title">$title$</h1>
+    $if(subtitle)$<p class="subtitle lead">$subtitle$</p>$endif$
+  </div>
+  $if(hide-description)$
+  $elseif(description)$
+  <div class="description">$description$</div>
+  $endif$
+  $title-metadata.html()$
+  $if(categories)$
+  <nav class="post-tags" aria-label="Categories">
+    $for(categories)$
+    <a href="$category-archive$#category=$categories$"><span>#</span>$categories$</a>
+    $endfor$
+  </nav>
+  $endif$
+</header>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Quarto generates separate sidebar and mobile footer links for the same source file.
+    const actions = document.querySelector("#quarto-margin-sidebar .toc-actions");
+    if (!actions) return;
+    document.querySelector("main").append(actions);
+    document.querySelector(".nav-footer .toc-actions")?.remove();
+  });
+</script>

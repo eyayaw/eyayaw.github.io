@@ -1,54 +1,161 @@
-/* ── Color tokens (from anthropic's palette) ───── */
+/* ── Base ───────────────────────────────────────────────────────────────── */
 :root {
-    --color-clay: #d97757;
-    --color-ivory-dark: #e8e6dc;
-    --color-ivory-light: #faf9f5;
-    --color-ivory-medium: #f0eee6;
+  --page-padding: 20px;
 }
 
-/* ── Base ───────────────────────────────────────────────────────────────── */
 body {
-  font-family: Inter, sans-serif;
-  background-color: var(--color-ivory-light);
-  padding: 20px;
-  line-height: 1.5;
+  padding: var(--page-padding);
+  font-size: 0.96rem;
+  line-height: 1.62;
+}
+
+::selection {
+  color: var(--bs-body-bg);
+  background: var(--bs-link-color);
+}
+
+mark {
+  color: var(--bs-heading-color);
 }
 
 a {
-  color: #a8512f; /* deep clay; passes WCAG AA on the ivory background */
   text-decoration: none;
+  text-underline-offset: 0.18em;
+}
+
+main p a:not(.footnote-ref, .footnote-back, .cv-link, :has(img)), main dd a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
 }
 
 a:hover {
-  color: var(--color-clay);
   text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
-summary {
-  cursor: pointer;
+h1.title, main h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: normal;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
-.navbar .nav-link.active {
-  color: #a8512f;
+h1.title {
+  font-size: clamp(1.7rem, 4vw, 2.1rem);
+  line-height: 1.16;
 }
 
-pre, code, .sourceCode {
-  font-family: "IBM Plex Mono", monospace;
+main h2 {
+  font-size: 1.4rem;
+}
+
+main blockquote {
+  border-color: var(--bs-border-color);
+  color: var(--bs-secondary-color);
+  overflow-wrap: anywhere;
 }
 
 /* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, .nav-footer, #quarto-appendix.default {
-  background-color: var(--color-ivory-medium);
+#quarto-header > nav {
+  /* Quarto gives the navbar a separate Bootstrap color scheme. */
+  --bs-link-hover-color: inherit;
+  --bs-border-color: inherit;
+  padding-block: 0.42rem;
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
-#footnotes {
-  background-color: var(--color-ivory-dark);
-  padding: 1rem 1.25rem;
-  border-radius: 6px;
+.navbar-brand {
+  margin-right: 1.25rem;
+}
+
+.navbar-title {
+  color: var(--bs-heading-color);
+  font-size: 1.17rem;
+  font-weight: 700;
+  letter-spacing: -0.052em;
+}
+
+/* Draw the Ethiopic full stop (።) even when the reader has no Ethiopic font. */
+.navbar-title::after {
+  content: "";
+  display: inline-block;
+  vertical-align: 0.35em;
+  width: 0.16em;
+  height: 0.16em;
+  margin-inline: 0.22em 0.26em;
+  color: var(--bs-link-hover-color);
+  background: currentColor;
+  border-radius: 35%;
+  box-shadow: 0.26em 0, 0 0.26em, 0.26em 0.26em;
+}
+
+#quarto-header .nav-link {
+  font-size: 0.89rem;
+  padding-inline: 0.65rem;
+}
+
+.navbar .nav-link:is(.active, :hover) .menu-text,
+:is(.blog, .post) .navbar a[href$="/blog.html"] .menu-text {
+  text-decoration: underline 2px var(--bs-link-hover-color);
+  text-underline-offset: 0.47em;
+}
+
+.navbar a:hover {
+  text-decoration: none;
+}
+
+.navbar .quarto-color-scheme-toggle {
+  min-width: 2rem;
+  min-height: 2rem;
+}
+
+footer.footer .nav-footer {
+  align-items: center;
+  border-top: 1px solid var(--bs-border-color);
+  font-size: 0.92rem;
+  row-gap: 0.35rem;
+}
+
+.nav-footer, .nav-footer a {
+  color: var(--bs-secondary-color);
+}
+
+.nav-footer-center > p {
+  display: flex;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.nav-footer-center a.bi {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  text-decoration: none;
+}
+
+.nav-footer a:is(:hover, :focus-visible) {
+  color: var(--bs-link-color);
+}
+
+.site-credit, .site-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  vertical-align: middle;
+}
+
+.site-credit .bi-heart-fill {
+  color: var(--bs-link-hover-color);
   font-size: 0.9em;
 }
 
-/* small inline brand logos (R, Python, DuckDB) used in text and the footer */
+.site-credit img {
+  height: 1.05em;
+  width: auto;
+}
+
+/* Small inline brand logos (R, Python, DuckDB) in text. */
 .inline-icon {
   width: 1.25rem;
   height: 1.25rem;
@@ -56,153 +163,577 @@ pre, code, .sourceCode {
 }
 
 .mufc {
-  color: #DA291C;
+  color: var(--united-red);
 }
 
 .cv-link {
   display: inline-block;
   padding: 1px 10px;
-  background-color: #2c3e50;
-  color: white;
-  text-decoration: none;
+  background-color: var(--bs-link-color);
+  color: var(--bs-body-bg);
   border-radius: 5px;
   margin: 10px 0;
   transition: background-color 0.3s ease;
 }
 
 .cv-link:hover {
-  background-color: #34495e;
-  color: white;
+  background-color: var(--bs-heading-color);
+  color: var(--bs-body-bg);
   text-decoration: none;
 }
 
-/* ── Homepage: profile box ──────────────────────────────────────────────── */
-.profile-box {
+/* ── Homepage ───────────────────────────────────────────────────────────── */
+.home #title-block-header {
+  display: grid;
+  grid-template-columns: clamp(3.55rem, 15vw, 4.65rem) 1fr;
+  column-gap: clamp(0.8rem, 3vw, 1.15rem);
+  margin: 0.5rem 0 1.25rem;
+}
+
+.home #title-block-header::before {
+  content: "";
+  grid-row: 1 / 3;
+  align-self: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: url("img/avatar.jpg") center / cover;
+}
+
+.home .quarto-title {
+  align-self: end;
+}
+
+.home h1.title {
+  margin: 0 0 0.18rem;
+  font-size: clamp(1.6rem, 4vw, 2.27rem);
+}
+
+.home #title-block-header .description {
+  margin: 0;
+  color: var(--bs-link-color);
+  font-size: clamp(0.84rem, 3vw, 0.95rem);
+}
+
+.home .quarto-title-meta {
+  display: none;
+}
+
+.home main > p {
+  margin-bottom: 0.82rem;
+}
+
+#recent-posts {
+  margin-top: 1.9rem;
+}
+
+#recent-posts h2 {
+  position: relative;
   display: flex;
-  gap: 16px;
-  background-color: var(--color-ivory-medium);
-  border: 1px solid var(--color-ivory-dark);
-  border-radius: 6px;
-  padding: 12px;
-  margin: 16px 0;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.47rem;
+  margin: 0 0 0.7rem;
+  padding: 0;
+  border: 0;
 }
 
-.avatar {
-  align-self: center;
+#recent-posts h2::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--bs-border-color);
 }
 
-.avatar img {
-  max-height: 6rem;
+#recent-posts .anchorjs-link {
+  position: absolute;
+  right: 0;
+  background: var(--bs-body-bg);
 }
 
-.profile-content {
-  align-self: center;
-  min-width: 0;
-}
-
-.profile-content p:first-of-type {
-  margin-top: 0;
-}
-
-.profile-content p + p {
-  margin-top: 1rem;
-}
-
-@media (max-width: 480px) {
-  .profile-box {
-    flex-direction: column;
-  }
-
-  .avatar img {
-    margin: 0 auto;
-  }
-}
-
-/* ── Homepage: lists (recent posts, hobby projects, quick links) ────────── */
 #recent-posts .quarto-listing {
   padding-bottom: 0;
 }
 
-#recent-posts ul,
-.hobby-projects ul {
-  padding-left: 1rem;
-}
-
-#recent-posts ul > li,
-.hobby-projects li,
-.quick-links-list li {
-  margin-bottom: 0.5rem;
-}
-
-.post-date {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.85em;
-  color: #555;
-}
-
-.quick-links-list ul {
-  list-style-type: none;
+#recent-posts ul {
+  list-style: none;
   padding-left: 0;
 }
 
-.quick-links-list i {
-  margin-right: 0.5rem;
+#recent-posts li {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+  column-gap: 1.35rem;
+  padding-block: 0.24rem;
+  line-height: 1.48;
 }
 
-/* ── Homepage: research projects ────────────────────────────────────────── */
-.research-project {
-  margin-bottom: 1.8rem;
-  padding-left: 1rem;
-  border-left: 3px solid var(--color-clay);
+@media (max-width: 32rem) {
+  #recent-posts li {
+    grid-template-columns: 1fr;
+    margin-bottom: 0.27rem;
+  }
 }
 
-/* research.qmd entries reuse the card; tame the heading inside it */
-.research-project h3 {
+/* ── Post listings ──────────────────────────────────────────────────────── */
+.blog #title-block-header:empty {
+  display: none;
+}
+
+.archive-nav {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(0.75rem, 3vw, 1.4rem);
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.archive-nav a {
+  padding-block: 0.35rem 0.6rem;
+  color: var(--bs-secondary-color);
+}
+
+.archive-nav a[aria-current] {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  border-bottom: 2px solid var(--bs-link-color);
+  margin-bottom: -1px;
+}
+
+.archive-nav a[type="application/rss+xml"] {
+  margin-left: auto;
+  font-size: 0.86rem;
+}
+
+.archive-nav a:hover {
+  color: var(--bs-link-color);
+  text-decoration: none;
+}
+
+:is(.home, .blog) .listing-date, .post :is(.date, .date-modified) {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+}
+
+main :is(h1, h2, h3, .listing-title) code {
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+
+.blog .quarto-post {
+  gap: 0.25rem 1.15rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.blog .quarto-post .metadata {
+  flex: none;
+  order: 0;
+  white-space: nowrap;
+  padding: 0;
+}
+
+.blog .quarto-post .body {
+  flex: 1;
+}
+
+.blog .listing-title {
+  font: 600 1.11rem/1.34 var(--bs-font-sans-serif);
+  letter-spacing: -0.022em;
+}
+
+.blog .listing-title a {
+  color: var(--bs-link-color);
+}
+
+.blog .quarto-post .listing-description {
+  font-size: 0.92rem;
+  line-height: 1.54;
+  margin: 0.3rem 0 0;
+}
+
+.blog .listing-description p {
+  margin: 0;
+}
+
+.blog .quarto-post .thumbnail {
+  flex-basis: 24%;
+}
+
+.blog .thumbnail:not(:has(img)) {
+  display: none;
+}
+
+.blog .quarto-post .thumbnail img {
+  margin-top: 0;
+}
+
+.blog .quarto-listing-category-title {
+  margin: 1.5rem 0 2.25rem;
+}
+
+.blog .category {
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+.blog .category:is(.active, :hover) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  color: var(--bs-link-color);
+}
+
+.blog .quarto-category-count {
+  display: none;
+}
+
+/* ── Blog posts ─────────────────────────────────────────────────────────── */
+.post #title-block-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.4rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.post #title-block-header > div:not(.quarto-title-meta) {
+  flex-basis: 100%;
+}
+
+.post .quarto-title-meta p a {
+  text-decoration: none;
+}
+
+.post #title-block-header .description {
+  color: var(--bs-secondary-color);
+  text-wrap: pretty;
+  margin-bottom: 0.25rem;
+}
+
+.post #title-block-header.default :is(.quarto-title-meta, .quarto-title-meta-author) {
+  --byline-gap: 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem var(--byline-gap);
+  overflow: clip;
+  overflow-clip-margin: 0.2rem;
+}
+
+.post .quarto-title-meta {
+  margin-right: auto;
+}
+
+.post :is(.quarto-title-meta, .quarto-title-meta-author) > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  position: relative;
+}
+
+/* A separator in the gap is clipped when its field starts a new line. */
+.post :is(.quarto-title-meta, .quarto-title-meta-author) > div::before {
+  content: "·";
+  position: absolute;
+  left: calc(var(--byline-gap) / -2);
+  transform: translateX(-50%);
+  color: var(--bs-secondary-color);
+}
+
+/* Label both dates only when a post has an update. */
+.post .quarto-title-meta-author > .quarto-title-meta-heading,
+.post .quarto-title-meta > div:not(:has(.date, .date-modified, .doi)) .quarto-title-meta-heading,
+.post .quarto-title-meta:not(:has(.date-modified)) > div:has(.date) .quarto-title-meta-heading {
+  display: none;
+}
+
+.post #title-block-header.default .quarto-title-meta-heading {
+  margin-top: 0;
+  font-size: 0.8rem;
+  text-transform: none;
+  color: var(--bs-secondary-color);
+  opacity: 1;
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.post-tags span {
+  color: var(--bs-link-hover-color);
+  font-weight: 600;
+  margin-right: 0.05em;
+}
+
+.post main > p, .post section > p {
+  max-width: 76ch;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.post section > h1 { font-size: 1.5rem; }
+.post section > h2 { font-size: 1.35rem; border: 0; padding: 0; }
+.post section > h3 { font-size: 1.1rem; }
+
+.post :is(h1, h2, h3, #TOC) code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.post #TOC {
+  margin-top: 0.75rem;
+}
+
+.post #TOC .nav-link {
+  color: var(--bs-secondary-color);
+  border-color: var(--bs-border-color);
+}
+
+.post #TOC .nav-link:is(.active, :hover) {
+  color: var(--bs-link-color) !important;
+  border-color: currentColor;
+}
+
+div.callout.callout-style-default {
+  background: var(--bs-tertiary-bg);
+  border-color: var(--bs-border-color);
+  border-left-color: var(--bs-link-color);
+}
+
+div.callout:is(.callout-warning, .callout-important) {
+  border-left-color: var(--bs-link-hover-color);
+}
+
+div.callout.callout-style-default > .callout-header {
+  background: none;
+  color: var(--bs-link-color);
+  opacity: 1;
+  padding-top: 0.45rem;
+}
+
+.quarto-dark .callout-icon-container {
+  filter: grayscale(1) brightness(2);
+}
+
+/* ── Code and tables ────────────────────────────────────────────────────── */
+main :is(p, li, td) code:not(pre code, .listing-title code) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: inherit;
+  background: var(--bs-tertiary-bg);
+  padding: 0.06em 0.23em;
+  border-radius: 0.18em;
+  box-decoration-break: clone;
+}
+
+div.sourceCode {
+  border: 0;
+}
+
+pre.sourceCode {
+  line-height: 1.55;
+}
+
+pre.sourceCode code span {
+  color: inherit;
+}
+
+pre.sourceCode code :is(.fu, .kw, .cf, .bu, .ex) {
+  color: var(--bs-link-color);
+}
+
+pre.sourceCode code :is(.st, .ch, .ss, .sc, .vs, .im) {
+  color: var(--code-string);
+}
+
+pre.sourceCode code :is(.dv, .at, .dt, .fl, .cn, .ot, .va) {
+  color: var(--code-value);
+}
+
+pre.sourceCode code :is(.co, .do, .an) {
+  color: var(--bs-secondary-color);
+}
+
+.table {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+
+.table thead th {
+  background-color: var(--bs-tertiary-bg);
+  color: var(--bs-heading-color);
+}
+
+main details > summary {
+  color: var(--bs-link-color);
+}
+
+.post .code-fold summary {
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+}
+
+.post .code-fold div.sourceCode {
+  margin-top: 0.4rem;
+}
+
+.post .columns {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.post .column {
+  flex: 1 1 22rem;
+  min-width: 0;
+}
+
+.post .quarto-layout-cell {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.post .nav-tabs {
+  --bs-nav-link-color: var(--bs-link-color);
+  --bs-nav-link-hover-color: var(--bs-link-hover-color);
+}
+
+.post .tab-pane {
+  overflow-x: auto;
+}
+
+.post .tab-pane > table {
+  font-size: 0.9rem;
+  width: max-content;
+}
+
+.post .tab-pane td {
+  max-width: min(36rem, 70vw);
+}
+
+.post #footnotes {
+  color: var(--bs-secondary-color);
+  overflow-wrap: anywhere;
+}
+
+#quarto-appendix #footnotes > ol {
+  margin-top: 0.5rem;
+  opacity: 1;
+}
+
+.footnote-back {
+  margin-left: 0.25em;
+}
+
+.post #footnotes li:target {
+  background: var(--bs-tertiary-bg);
+}
+
+.post #footnotes li + li {
+  margin-top: 0.45rem;
+}
+
+main .toc-actions ul {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0 0;
+  padding: 0.85rem 0 0;
+  border-top: 1px solid var(--bs-border-color);
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+}
+
+main .toc-actions a:not(:hover, :focus-visible) {
+  color: inherit;
+}
+
+main .toc-actions i.empty {
+  display: none;
+}
+
+main .toc-actions li + li::before {
+  content: "·";
+  margin-inline: 0.55em;
+}
+
+/* ── Research and About ─────────────────────────────────────────────────── */
+.research .quarto-title, .about-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.research .subtitle, .about-heading > p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.research .level2 {
+  margin-bottom: 1.5rem;
+}
+
+.research .level2 + .level2 {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 1.4rem;
+}
+
+.research details > summary {
+  font-size: 0.9rem;
+}
+
+.research details[open] > summary {
+  margin-bottom: 0.5rem;
+}
+
+.research h2 {
   margin-top: 0;
   font-size: 1.25rem;
+  border: none;
+  padding: 0;
 }
 
-.research-project p {
-  margin: 0 0 0.5rem;
-}
-
-.research-project p:last-child {
-  margin-bottom: 0;
-}
-
-.research-title {
-  font-weight: bold;
-  display: block;
-}
-
-.research-summary {
-  font-size: 0.9em;
-  color: #555;
+.research h2 + p {
+  margin-bottom: 0.5rem;
 }
 
 /* ── About page ─────────────────────────────────────────────────────────── */
-/* Mimic Jolla about theme */
 .about-image {
   object-fit: cover;
   margin: 0 auto 1.5em;
   width: 15em;
   height: 15em;
-  border-radius: 50%; /* round */
+  border-radius: 50%;
   display: block;
 }
 
 .intro-text {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.4rem;
 }
 
 .pronunciation {
-  color: #555;
+  color: var(--bs-secondary-color);
   font-size: 0.9em;
 }
 
-.bio-section {
-  margin: 2rem 0;
+.about-heading {
+  border-bottom: 1px solid var(--bs-border-color);
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+}
+
+.about-heading h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 .bio-text {
@@ -215,12 +746,12 @@ pre, code, .sourceCode {
   object-fit: cover;
   margin: 1.5rem 0;
   border-radius: 4px;
-  border: 1px solid #e8e2bf;
+  border: 1px solid var(--bs-border-color);
 }
 
 .location-caption {
   text-align: center;
   font-size: 0.85em;
-  color: #555;
+  color: var(--bs-secondary-color);
   margin-top: 0.5rem;
 }

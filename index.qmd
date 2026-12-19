@@ -1,92 +1,30 @@
 ---
 title: "Eyayaw Beze"
 description: "Urban economist and data enthusiast."
-page-layout: full
+image: /img/avatar.jpg
+body-classes: home
 listing:
-    - id: recent-posts
-      contents: posts
-      type: default
-      sort: "date desc"
-      categories: false
-      sort-ui: false
-      filter-ui: false
-      max-items: 8
-      template: recent-posts.ejs
+  id: recent-posts
+  contents: posts
+  sort: "date desc"
+  fields: [date, title]
+  date-format: MMM DD, YYYY
+  max-items: 8
+  template: recent-posts.ejs
 ---
 
-
 ```{=html}
-<div class="profile-box">
-    <div class="avatar">
-      <img src="/img/avatar.jpg" alt="Eyayaw">
-    </div>
-    <div class="profile-content">
-      <p>I'm Eyayaw, a Ph.D. <a href="/research.html">urban/regional economist</a> by training, and data scientist by passion. You can poke at my dissertation <a href="https://github.com/eyayaw/dissertation">here</a>. I share thoughts and insights about academic life, research workflows, and <code>programming{tutorials,deep dives,tips}</code>, and cli tools on my <a href="/blog.html">blog</a>. I swing around 🇳🇱 & 🇩🇪.</p>
-      <p>An avid fan of oss, particularly of
-      <img src="/img/icons/r.svg" alt="R" class="inline-icon">,
-      <img src="/img/icons/python.svg" alt="Python" class="inline-icon">, &
-      <img src="/img/icons/DuckDB_icon-lightmode.svg" alt="DuckDB" class="inline-icon">.</p>
-      <p>⚽ A Proud
-      <span class="mufc">Manchester</span> United fan since 2005!</p>
-      <p><a href="about.html">More about me...</a></p>
-    </div>
-  </div>
+<p>I'm Eyayaw, a Ph.D. <a href="/research.html">urban/regional economist</a> by training, and data scientist by passion. You can poke at my dissertation <a href="https://github.com/eyayaw/dissertation">here</a>. I share thoughts and insights about academic life, research workflows, and <code>programming{tutorials,deep dives,tips}</code>, and cli tools on my <a href="/blog.html">blog</a>. <span class="text-nowrap">I swing around 🇳🇱 & 🇩🇪.</span></p>
+<p>An avid fan of oss, particularly of
+<span class="text-nowrap"><img src="/img/icons/r.svg" alt="R" class="inline-icon">,
+<img src="/img/icons/python.svg" alt="Python" class="inline-icon">, &
+<img src="/img/icons/DuckDB_icon-lightmode.svg" alt="DuckDB" class="inline-icon">.</span></p>
+<p>⚽ A Proud
+<span class="mufc">Manchester</span> United fan <span class="text-nowrap">since 2005!</span></p>
+<p><a href="about.html">More about me</a> · <a href="cv.html">CV</a></p>
 ```
-
 
 ## Recent Posts
 
 ::: {#recent-posts}
-:::
-
-
-## Research Projects
-
-::: {.research-project}
-[Testing the Gradient Predictions of the Monocentric City Model in Addis Ababa]{.research-title}
-
-[SSRN Pre-print]({{< var paper-addis >}}) | [Code]({{< var code-addis >}})
-
-[New empirical evidence confirming key predictions of the monocentric city model in a developing country context using real estate data from Addis Ababa.]{.research-summary}
-:::
-
-::: {.research-project}
-[The impact of COVID-19 on real estate markets in Germany]{.research-title}
-
-[German Economic Review]({{< var paper-covid >}}) | [Code]({{< var code-covid >}})
-
-[Examines the impact of the COVID-19 pandemic on the German housing market, finding minimal changes in house rents and prices in favor of suburban areas and attributing differences from the US "donut effect" to cultural and structural factors.]{.research-summary}
-:::
-
-::: {.research-project}
-[Geographic Constraints and the Housing Supply Elasticity in Germany]{.research-title}
-
-[Ruhr Economic Papers #1003]({{< var paper-elasticity >}}) | [Code]({{< var code-elasticity >}})
-
-[Estimates the price elasticity of housing supply and the impact of geographic constraints in Germany from 2008-2019 using the Bartik instrument. The housing supply is, on average, inelastic, about 0.23 across counties, with highly (land) developed counties showing lower elasticity.]{.research-summary}
-:::
-
-
-## Hobby Projects
-
-::: {.hobby-projects}
-- [eyayaw/cleaning-RWI-GEO-RED](https://github.com/eyayaw/cleaning-RWI-GEO-RED): Scripts for cleaning, tidying, and hedonic model estimation for [Immoscout24/RWI-GEO-RED](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz/data-sets/rwi-geo-red/x-real-estate-data-and-price-indices) real estate data
-- [eyayaw/ethio-data-archive](https://github.com/eyayaw/ethio-data-archive): Data collection efforts on a myriad of topics in Ethiopia
-- Social Media Data
-  - [eyayaw/ethio-youtube-channels](https://github.com/eyayaw/ethio-youtube-channels): Daily YouTube stats for selected Ethiopian channels
-  - [eyayaw/facebook-data](https://github.com/eyayaw/facebook-data): Extracting data from facebook using an Apify actor | [Shiny App](https://eyayaw.shinyapps.io/fb-post-analyzer/)
-  - [eyayaw/twitter-data](https://github.com/eyayaw/twitter-data): Extracting Twitter data using an Apify actor
-  - [eyayaw/telegram-data](https://github.com/eyayaw/telegram-data): Extracting Telegram data using the telegram API
-- [eyayaw/random-viz](https://github.com/eyayaw/random-viz): A visualization project to explore trends and patterns
-:::
-
-
-## Quick Links
-
-::: {.quick-links-list}
-- <i class="bi bi-github" aria-hidden="true"></i> [github.com/eyayaw]({{< var github >}})
-- <i class="bi bi-linkedin" aria-hidden="true"></i> [linkedin.com/in/eyayaw]({{< var linkedin >}})
-- <i class="bi bi-twitter" aria-hidden="true"></i> [twitter.com/eyayaw]({{< var twitter >}})
-- <i class="bi bi-mastodon" aria-hidden="true"></i> [mastodon.social/@eyayaw]({{< var mastodon >}})
-- <i class="bi bi-bluesky" aria-hidden="true"></i> [bsky.app/profile/eyayaw.bsky.social]({{< var bluesky >}})
 :::

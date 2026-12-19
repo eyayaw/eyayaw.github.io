@@ -24,10 +24,6 @@
    right after a comparison it tucks under.
 */
 
-:root {
-    --til-muted: #5f5b51; /* warm gray for labels and asides */
-}
-
 /* ── Code blocks: the pre is the box—a flat tint, no chrome ───────────── */
 div.sourceCode {
     margin: 1.25rem 0;
@@ -36,10 +32,8 @@ div.sourceCode {
 }
 
 div.sourceCode pre.sourceCode {
-    margin: 0;
     padding: 0.75rem 1rem;
-    background-color: var(--color-ivory-medium);
-    border: 0;
+    background-color: var(--bs-tertiary-bg);
     border-radius: 4px;
     line-height: 1.55;
     tab-size: 4;
@@ -58,7 +52,7 @@ pre.sourceCode span.ot {
 :not(pre) > code:not(.sourceCode) {
     padding: 0.1em 0.3em;
     border-radius: 4px;
-    background-color: var(--color-ivory-medium);
+    background-color: var(--bs-tertiary-bg);
     color: inherit;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
@@ -112,17 +106,13 @@ pre.sourceCode span.ot {
 /* ── Labels: lowercase, above each box. The script in `_metadata.yml` writes
    the normalized language name into data-lang at load; the label stays hidden
    until then, so with JS off there's no empty gap (just no label). ────────── */
-.compare div.sourceCode::before {
+.compare div.sourceCode[data-lang]::before {
     content: attr(data-lang);
     display: block;
     margin-bottom: 0.4rem;
-    font-family: "IBM Plex Mono", monospace;
     font-size: 0.75rem;
     text-align: center;
-    color: var(--til-muted);
-}
-.compare div.sourceCode:not([data-lang])::before {
-    display: none;
+    color: var(--bs-secondary-color);
 }
 
 /* the label sits at the top of quarto's copy-button scaffold (which is
@@ -132,16 +122,11 @@ pre.sourceCode span.ot {
     top: 1.5rem;
 }
 
-/* ── Title-block categories: match the site's lowercase voice ───────────── */
-.quarto-title .quarto-categories .quarto-category {
-    text-transform: lowercase;
-}
-
 /* ── Quiet aside ────────────────────────────────────────────────────────── */
 .til-note {
     margin: 1rem 0;
     font-size: 0.875rem;
-    color: var(--til-muted);
+    color: var(--bs-secondary-color);
 }
 
 .til-note p {

@@ -3,13 +3,25 @@
 [eyayaw.github.io](https://eyayaw.github.io), built with [Quarto](https://quarto.org/).
 
 ```sh
-uv run scripts/new.py post "<TITLE>" # kinds: post,package,talk,til; --help for flags
+uv run scripts/new.py post "<TITLE>" # kinds: post,package,til; --help for flags
 uv run scripts/check_posts.py # frontmatter + categories
 uv run python -m unittest tests/test_*.py
 ```
 
 `new.py` drops a `draft: true` skeleton at `<section>/<slug>/index.qmd`, flip it for publish.
-A talk is a post: pass `--date` as the day it was given, which the title block labels "Talk given".
+
+## Where to change things
+
+- `index.qmd` sets how many recent posts to show. `recent-posts.ejs` lays out each row.
+- `blog.qmd` and `til.qmd` each define an archive with its own category filters and RSS feed.
+- `posts/_metadata.yml` and `til/_metadata.yml` set each section's defaults. Both use
+  `_templates/title-block.html` to link hashtags to their own archive. Add
+  `date-modified: "YYYY-MM-DD"` to a post to show both dates.
+- `juniper.scss` and `sage.scss` set the light and dark colors. Quarto follows the system setting
+  until the reader switches modes in the navbar.
+- `styles.css` styles both modes. `layout.scss` sets the shared defaults, grid, and breakpoints.
+
+Run `quarto preview` to check a change locally. Run `quarto render` to rebuild the whole site.
 
 ## Stuff I may forget
 

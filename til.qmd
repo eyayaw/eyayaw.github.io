@@ -1,11 +1,19 @@
 ---
-title: "Today I Learned (TIL)"
+pagetitle: "Today I Learned"
+body-classes: blog
 listing:
   contents: til
   sort: "date desc"
   type: default
+  fields: [date, title, description]
+  date-format: MMM DD, YYYY
   categories: true
-  feed: true
-page-layout: full
-title-block-banner: true
+  feed:
+    title: "Eyayaw Beze · Today I Learned"
 ---
+
+<nav class="archive-nav" aria-label="Blog">
+  <a href="blog.html">Posts</a>
+  <a href="til.html" aria-current="page">Today I Learned</a>
+  <a href="til.xml" type="application/rss+xml" aria-label="Today I Learned RSS"><i class="bi bi-rss" aria-hidden="true"></i> RSS</a>
+</nav>

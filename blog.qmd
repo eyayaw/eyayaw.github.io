@@ -1,10 +1,18 @@
 ---
+pagetitle: Posts
+body-classes: blog
 listing:
   contents: posts
   sort: "date desc"
   type: default
+  fields: [date, title, description, image]
+  date-format: MMM DD, YYYY
   categories: true
   feed: true
-page-layout: full
-title-block-banner: true
 ---
+
+<nav class="archive-nav" aria-label="Blog">
+  <a href="blog.html" aria-current="page">Posts</a>
+  <a href="til.html">Today I Learned</a>
+  <a href="blog.xml" type="application/rss+xml" aria-label="Posts RSS"><i class="bi bi-rss" aria-hidden="true"></i> RSS</a>
+</nav>

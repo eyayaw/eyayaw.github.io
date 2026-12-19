@@ -17,7 +17,6 @@ execute:
   echo: true
   warning: false
   message: false
-page-layout: full
 ---
 
 
@@ -62,6 +61,7 @@ Say you're an _economist_ looking for _data science_ roles in the _Netherlands_,
 
 ```{sh}
 #| label: linkedin-scraper
+#| eval: false
 #| code-fold: show
 #| code-overflow: scroll
 jobrake linkedin \
@@ -79,6 +79,7 @@ jobrake linkedin \
 
 ```{sh}
 #| label: indeed-scraper
+#| eval: false
 #| code-fold: show
 jobrake indeed \
         -q "economist OR data scientist" \
@@ -139,12 +140,16 @@ By default, results are compact JSON on stdout:
 
 ````{sh}
 #| label: default-stdout-output
-#| output: asis
+#| eval: false
 jobrake linkedin \
 -q "data scientist" \
 -l "london, england" -n 5 2>/dev/null \
 | jq -r '"```json\n\(.)\n```"'
 ````
+
+```json
+[{"site":"linkedin","id":"4460492939","url":"https://uk.linkedin.com/jobs/view/data-scientist-or-senior-data-scientist-at-hoare-lea-4460492939","title":"Data Scientist or Senior Data Scientist","company":"Hoare Lea","location":"London Area, United Kingdom","date":"2026-09-03"},{"site":"linkedin","id":"4437696372","url":"https://uk.linkedin.com/jobs/view/data-scientist-ai-advanced-analytics-public-sector-at-ibm-4437696372","title":"Data Scientist - AI & Advanced Analytics (Public Sector)","company":"IBM","location":"London, England, United Kingdom","date":"2026-09-03"},{"site":"linkedin","id":"4451513631","url":"https://uk.linkedin.com/jobs/view/data-scientist-maidenhead-%C2%A340-45k-at-solas-it-recruitment-4451513631","title":"Data Scientist - Maidenhead (£40-45k","company":"Solas IT Recruitment","location":"Maidenhead, England, United Kingdom","date":"2026-09-02"},{"site":"linkedin","id":"4463387995","url":"https://uk.linkedin.com/jobs/view/data-scientist-at-clearscore-4463387995","title":"Data Scientist","company":"ClearScore","location":"London, England, United Kingdom","date":"2026-09-04"},{"site":"linkedin","id":"4459327487","url":"https://uk.linkedin.com/jobs/view/data-scientist-maidenhead-%C2%A340-45k-at-solas-it-recruitment-4459327487","title":"Data Scientist - Maidenhead (£40-45k)","company":"Solas IT Recruitment","location":"Maidenhead, England, United Kingdom","date":"2026-09-02"}]
+```
 
 ## Descriptions and other details
 
