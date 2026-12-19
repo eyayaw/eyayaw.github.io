@@ -13,7 +13,7 @@ uv run python -m unittest tests/test_*.py
 ## Where to change things
 
 - `index.qmd` sets how many recent posts to show. `recent-posts.ejs` lays out each row.
-- `blog.qmd` controls the archive, category filters, and RSS feed.
+- `blog.qmd` and `til.qmd` each define an archive with its own category filters and RSS feed.
 - `posts/_metadata.yml` and `til/_metadata.yml` set each section's defaults. Both use
   `_templates/title-block.html` to link hashtags to their own archive. Add
   `date-modified: "YYYY-MM-DD"` to a post to show both dates.

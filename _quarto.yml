@@ -33,8 +33,6 @@ website:
         href: projects.qmd
       - text: blog
         href: blog.qmd
-      - text: til
-        href: til.qmd
       - text: setup
         href: my-setup.qmd
       - text: about

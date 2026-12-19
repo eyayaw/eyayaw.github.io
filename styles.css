@@ -94,7 +94,8 @@ main blockquote {
   padding-inline: 0.65rem;
 }
 
-.navbar .nav-link:is(.active, :hover) .menu-text {
+.navbar .nav-link:is(.active, :hover) .menu-text,
+:is(.blog, .post) .navbar a[href$="/blog.html"] .menu-text {
   text-decoration: underline 2px var(--bs-link-hover-color);
   text-underline-offset: 0.47em;
 }
@@ -275,6 +276,40 @@ footer.footer .nav-footer {
 }
 
 /* ── Post listings ──────────────────────────────────────────────────────── */
+.blog #title-block-header:empty {
+  display: none;
+}
+
+.archive-nav {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(0.75rem, 3vw, 1.4rem);
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.archive-nav a {
+  padding-block: 0.35rem 0.6rem;
+  color: var(--bs-secondary-color);
+}
+
+.archive-nav a[aria-current] {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  border-bottom: 2px solid var(--bs-link-color);
+  margin-bottom: -1px;
+}
+
+.archive-nav a[type="application/rss+xml"] {
+  margin-left: auto;
+  font-size: 0.86rem;
+}
+
+.archive-nav a:hover {
+  color: var(--bs-link-color);
+  text-decoration: none;
+}
+
 :is(.home, .blog) .listing-date, .post :is(.date, .date-modified) {
   font-family: var(--bs-font-monospace);
   font-size: 0.8rem;
@@ -305,7 +340,8 @@ main :is(h1, h2, h3, .listing-title) code {
 }
 
 .blog .listing-title {
-  font-size: 1.15rem;
+  font: 600 1.11rem/1.34 var(--bs-font-sans-serif);
+  letter-spacing: -0.022em;
 }
 
 .blog .listing-title a {
@@ -313,7 +349,8 @@ main :is(h1, h2, h3, .listing-title) code {
 }
 
 .blog .quarto-post .listing-description {
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  line-height: 1.54;
   margin: 0.3rem 0 0;
 }
 
@@ -334,7 +371,7 @@ main :is(h1, h2, h3, .listing-title) code {
 }
 
 .blog .quarto-listing-category-title {
-  margin-top: 1rem;
+  margin: 1.5rem 0 2.25rem;
 }
 
 .blog .category {
@@ -342,17 +379,14 @@ main :is(h1, h2, h3, .listing-title) code {
   line-height: 1.75;
 }
 
-.blog .category.active {
+.blog .category:is(.active, :hover) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
   color: var(--bs-link-color);
 }
 
 .blog .quarto-category-count {
   display: none;
-}
-
-.blog .quarto-margin-footer {
-  margin-top: 0.75rem;
-  font-size: 0.9rem;
 }
 
 /* ── Blog posts ─────────────────────────────────────────────────────────── */
