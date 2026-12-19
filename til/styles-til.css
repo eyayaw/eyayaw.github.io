@@ -126,11 +126,6 @@ pre.sourceCode span.ot {
     top: 1.5rem;
 }
 
-/* ── Title-block categories: match the site's lowercase voice ───────────── */
-.quarto-title .quarto-categories .quarto-category {
-    text-transform: lowercase;
-}
-
 /* ── Quiet aside ────────────────────────────────────────────────────────── */
 .til-note {
     margin: 1rem 0;

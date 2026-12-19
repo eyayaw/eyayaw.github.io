@@ -11,7 +11,7 @@
   $if(categories)$
   <nav class="post-tags" aria-label="Categories">
     $for(categories)$
-    <a href="/blog.html#category=$categories$">#$categories$</a>
+    <a href="$category-archive$#category=$categories$"><span>#</span>$categories$</a>
     $endfor$
   </nav>
   $endif$

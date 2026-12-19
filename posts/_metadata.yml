@@ -2,7 +2,7 @@ repo-actions: true
 body-classes: post
 date-format: MMM D, YYYY
 title-block-banner: false
-# Quarto can send tags back to Recent Posts. Only the blog has category filters.
+category-archive: /blog.html
 template-partials:
   - ../_templates/title-block.html
 smooth-scroll: true

@@ -267,9 +267,10 @@ pre, code, .sourceCode {
   font-size: 0.85rem;
 }
 
-.post-tags a::first-letter {
-  font-weight: 700;
-  letter-spacing: 0.07em;
+.post-tags span {
+  color: var(--bs-link-hover-color);
+  font-weight: 600;
+  margin-right: 0.05em;
 }
 
 .post main > p, .post section > p {

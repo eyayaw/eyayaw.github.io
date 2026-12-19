@@ -1,5 +1,13 @@
 repo-actions: true
+body-classes: post
+date-format: MMM D, YYYY
+title-block-banner: false
+category-archive: /til.html
+template-partials:
+  - ../_templates/title-block.html
 smooth-scroll: true
+language:
+  title-block-modified: Updated
 author:
   - name: Eyayaw Beze
     url: "{{< var github >}}"
