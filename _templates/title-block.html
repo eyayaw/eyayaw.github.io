@@ -16,3 +16,12 @@
   </nav>
   $endif$
 </header>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Quarto generates separate sidebar and mobile footer links for the same source file.
+    const actions = document.querySelector("#quarto-margin-sidebar .toc-actions");
+    if (!actions) return;
+    document.querySelector("main").append(actions);
+    document.querySelector(".nav-footer .toc-actions")?.remove();
+  });
+</script>

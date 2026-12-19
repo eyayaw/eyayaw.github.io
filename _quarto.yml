@@ -14,7 +14,7 @@ website:
   description: "Eyayaw Beze's personal website"
   site-url: https://eyayaw.github.io/
   repo-url: https://github.com/eyayaw/eyayaw.github.io
-  repo-actions: [source, edit, issue]
+  repo-actions: [source, edit]
   twitter-card:
     title: Eyayaw
     creator: "@eyayaw"

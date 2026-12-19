@@ -363,6 +363,30 @@ pre, code, .sourceCode {
   margin-top: 0.45rem;
 }
 
+main .toc-actions ul {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0 0;
+  padding: 0.85rem 0 0;
+  border-top: 1px solid var(--bs-border-color);
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+}
+
+main .toc-actions a:not(:hover, :focus-visible) {
+  color: inherit;
+}
+
+main .toc-actions i.empty {
+  display: none;
+}
+
+main .toc-actions li + li::before {
+  content: "·";
+  margin-inline: 0.55em;
+}
+
 /* ── Research ───────────────────────────────────────────────────────────── */
 .research .quarto-title {
   display: flex;
