@@ -17,7 +17,6 @@ execute:
   echo: true
   warning: false
   message: false
-page-layout: full
 ---
 
 
