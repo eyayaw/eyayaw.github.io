@@ -31,7 +31,6 @@ website:
   google-analytics: "G-0MBR68SHL8"
   navbar:
     title: eyayaw
-    background: light
     left:
       - text: research
         href: research.qmd
@@ -62,7 +61,10 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, layout.scss, juniper.scss]
+      dark: [cosmo, layout.scss, sage.scss]
+    respect-user-color-scheme: true
     css: styles.css
     toc-title: Contents
     smooth-scroll: true

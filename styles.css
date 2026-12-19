@@ -1,51 +1,74 @@
-/* ── Color tokens (from anthropic's palette) ───── */
-:root {
-    --color-clay: #d97757;
-    --color-ivory-dark: #e8e6dc;
-    --color-ivory-light: #faf9f5;
-    --color-ivory-medium: #f0eee6;
+/* Type and links */
+h1.title, .profile h1, main h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: normal;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
-/* ── Base ───────────────────────────────────────────────────────────────── */
-body {
-  font-family: Inter, sans-serif;
-  background-color: var(--color-ivory-light);
-  padding: 20px;
-  line-height: 1.5;
+#quarto-header .nav-link, .profile p, .blog .category,
+.blog .listing-description, .byline, .pronunciation, .location-caption {
+  font-size: 0.875rem;
 }
 
 a {
-  color: #a8512f; /* deep clay; passes WCAG AA on the ivory background */
-  text-decoration: none;
+  text-underline-offset: 0.18em;
 }
 
-a:hover {
-  color: var(--color-clay);
+main p a:not(.footnote-ref, .footnote-back, .btn), main dd a {
   text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
 }
 
-summary {
-  cursor: pointer;
+mark {
+  color: var(--bs-heading-color);
 }
 
-.navbar .nav-link.active {
-  color: #a8512f;
+main blockquote, #footnotes, .byline, .pronunciation, .location-caption,
+.post #title-block-header .description {
+  color: var(--bs-secondary-color);
 }
 
-pre, code, .sourceCode {
-  font-family: "IBM Plex Mono", monospace;
+main blockquote, #footnotes, main code, #TOC code {
+  overflow-wrap: anywhere;
 }
 
-/* ── Site chrome ────────────────────────────────────────────────────────── */
-#quarto-header > nav, .nav-footer, #quarto-appendix.default {
-  background-color: var(--color-ivory-medium);
+/* Navigation */
+#quarto-header > nav {
+  --bs-link-hover-color: inherit;
+  --bs-border-color: inherit;
+  padding-block: 0.42rem;
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
-#footnotes {
-  background-color: var(--color-ivory-dark);
-  padding: 1rem 1.25rem;
-  border-radius: 6px;
-  font-size: 0.9em;
+.navbar-title {
+  color: var(--bs-heading-color);
+  font-weight: 700;
+  letter-spacing: -0.052em;
+}
+
+/* Draw ። even without an Ethiopic font. */
+.navbar-title::after {
+  content: "";
+  display: inline-block;
+  vertical-align: 0.35em;
+  width: 0.16em;
+  height: 0.16em;
+  margin-inline: 0.22em 0.26em;
+  color: var(--bs-link-hover-color);
+  background: currentColor;
+  border-radius: 35%;
+  box-shadow: 0.26em 0, 0 0.26em, 0.26em 0.26em;
+}
+
+.navbar .nav-link:is(.active, :hover) .menu-text,
+:is(.blog, .post) .navbar a[href$="/blog.html"] .menu-text {
+  text-decoration: underline 2px var(--bs-link-hover-color);
+  text-underline-offset: 0.47em;
+}
+
+.navbar a:hover, .archive-nav a:hover {
+  text-decoration: none;
 }
 
 footer.footer .nav-footer {
@@ -116,7 +139,7 @@ footer.footer .nav-footer {
 }
 
 .mufc {
-  color: #DA291C;
+  color: var(--united-red);
 }
 
 .listing-date, .byline .date {
