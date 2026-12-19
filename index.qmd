@@ -1,38 +1,38 @@
 ---
-title: "Eyayaw Beze"
+pagetitle: "Eyayaw Beze"
 description: "Urban economist and data enthusiast."
-page-layout: full
+image: /img/avatar.jpg
 listing:
-    - id: recent-posts
-      contents: posts
-      type: default
-      sort: "date desc"
-      categories: false
-      sort-ui: false
-      filter-ui: false
-      max-items: 8
-      template: recent-posts.ejs
+  id: recent-posts
+  contents: posts
+  sort: "date desc"
+  fields: [date, title]
+  max-items: 8
+  template: recent-posts.ejs
 ---
 
+::: {.profile .d-flex .align-items-center .gap-3 .mb-4}
+![]({{< meta image >}}){.rounded-circle fig-alt="Eyayaw Beze"}
 
-```{=html}
-<div class="profile-box">
-    <div class="avatar">
-      <img src="/img/avatar.jpg" alt="Eyayaw">
-    </div>
-    <div class="profile-content">
-      <p>I'm Eyayaw, a Ph.D. <a href="/research.html">urban/regional economist</a> by training, and data scientist by passion. You can poke at my dissertation <a href="https://github.com/eyayaw/dissertation">here</a>. I share thoughts and insights about academic life, research workflows, and <code>programming{tutorials,deep dives,tips}</code>, and cli tools on my <a href="/blog.html">blog</a>. I swing around 🇳🇱 & 🇩🇪.</p>
-      <p>An avid fan of oss, particularly of
-      <img src="/img/icons/r.svg" alt="R" class="inline-icon">,
-      <img src="/img/icons/python.svg" alt="Python" class="inline-icon">, &
-      <img src="/img/icons/DuckDB_icon-lightmode.svg" alt="DuckDB" class="inline-icon">.</p>
-      <p>⚽ A Proud
-      <span class="mufc">Manchester</span> United fan since 2005!</p>
-      <p><a href="about.html">More about me...</a></p>
-    </div>
-  </div>
-```
+# {{< meta pagetitle >}} {#eyayaw .unlisted}
 
+{{< meta description >}}
+:::
+
+I'm Eyayaw, a Ph.D. [urban/regional economist](research.qmd) by training, and data scientist by
+passion. You can poke at my dissertation [here](https://github.com/eyayaw/dissertation).
+I share thoughts and insights about academic life, research workflows, and
+`programming{tutorials,deep dives,tips}`, and cli tools on my [blog](blog.qmd).
+[I swing around 🇳🇱 & 🇩🇪.]{.text-nowrap}
+
+An avid fan of oss, particularly of
+[![R](/img/icons/r.svg){.inline-icon},
+![Python](/img/icons/python.svg){.inline-icon}, &
+![DuckDB](/img/icons/DuckDB_icon-lightmode.svg){.inline-icon}.]{.text-nowrap}
+
+⚽ A Proud [Manchester]{.mufc} United fan [since 2005!]{.text-nowrap}
+
+[More about me](about.qmd) · [CV](cv.qmd)
 
 ## Recent Posts
 

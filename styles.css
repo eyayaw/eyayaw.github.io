@@ -48,17 +48,6 @@ pre, code, .sourceCode {
   font-size: 0.9em;
 }
 
-/* small inline brand logos (R, Python, DuckDB) used in text and the footer */
-.inline-icon {
-  width: 1.25rem;
-  height: 1.25rem;
-  vertical-align: text-bottom;
-}
-
-.mufc {
-  color: #DA291C;
-}
-
 footer.footer .nav-footer {
   align-items: center;
   border-top: 1px solid var(--bs-border-color);
@@ -101,65 +90,39 @@ footer.footer .nav-footer {
   height: 1em;
 }
 
-/* ── Homepage: profile box ──────────────────────────────────────────────── */
-.profile-box {
-  display: flex;
-  gap: 16px;
-  background-color: var(--color-ivory-medium);
-  border: 1px solid var(--color-ivory-dark);
-  border-radius: 6px;
-  padding: 12px;
-  margin: 16px 0;
+/* Homepage */
+#title-block-header:empty {
+  display: none;
 }
 
-.avatar {
-  align-self: center;
+.profile img {
+  width: clamp(3.55rem, 15vw, 4.65rem);
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
-.avatar img {
-  max-height: 6rem;
+.profile h1, .profile p {
+  margin: 0;
 }
 
-.profile-content {
-  align-self: center;
-  min-width: 0;
+.profile p, main details > summary {
+  color: var(--bs-link-color);
 }
 
-.profile-content p:first-of-type {
-  margin-top: 0;
+.inline-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  vertical-align: text-bottom;
 }
 
-.profile-content p + p {
-  margin-top: 1rem;
+.mufc {
+  color: #DA291C;
 }
 
-@media (max-width: 480px) {
-  .profile-box {
-    flex-direction: column;
-  }
-
-  .avatar img {
-    margin: 0 auto;
-  }
-}
-
-/* ── Homepage: lists (recent posts, hobby projects, quick links) ────────── */
-#recent-posts .quarto-listing {
-  padding-bottom: 0;
-}
-
-#recent-posts ul {
-  padding-left: 1rem;
-}
-
-#recent-posts ul > li {
-  margin-bottom: 0.5rem;
-}
-
-.post-date {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.85em;
-  color: #555;
+.listing-date, .byline .date {
+  font: 0.8125rem var(--bs-font-monospace);
+  color: var(--bs-secondary-color);
+  white-space: nowrap;
 }
 
 /* Research and About */
