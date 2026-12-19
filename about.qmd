@@ -13,17 +13,13 @@ Hi there, this is Eyayaw Beze (እያያው ተካ).
 
 <span class="pronunciation">Help pronounce my name? Think of the <a href="https://www.youtube.com/watch?v=Wm4R8d0d8kU">Old McDonald song</a> --- "E-I-E-I-O".</span>
 
-::: {#socials}
-[CV](cv.qmd) ·
-[LinkedIn]({{< var linkedin >}}) ·
-[Bluesky]({{< var bluesky >}}) ·
-[Mastodon]({{< var mastodon >}}) ·
-[Twitter]({{< var twitter >}})
 :::
 
-:::
-
+::: about-heading
 ## About Me
+
+[CV](cv.qmd)
+:::
 
 ::: bio-text
 I grew up in a small village called Shumshuha (ሹምሹሃ) (aka Lalibela

@@ -23,13 +23,14 @@
     }
   }
 
-  .nav-footer-right, .nav-footer-center {
+  .nav-footer > div {
     margin-block: 0;
   }
+}
 
-  // Quarto inserts a nonbreaking space here, plus repository links on posts.
-  .nav-footer-center:not(:has(*)) {
-    display: none;
+@include media-breakpoint-up(md) {
+  .nav-footer-center {
+    flex: none;
   }
 }
 
