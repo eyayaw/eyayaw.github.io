@@ -184,8 +184,9 @@ footer.footer .nav-footer {
 /* ── Homepage ───────────────────────────────────────────────────────────── */
 .home #title-block-header {
   display: grid;
-  grid-template-columns: min(5.2rem, 18vw) 1fr;
-  column-gap: 1rem;
+  grid-template-columns: clamp(3.55rem, 15vw, 4.65rem) 1fr;
+  column-gap: clamp(0.8rem, 3vw, 1.15rem);
+  margin: 0.5rem 0 1.25rem;
 }
 
 .home #title-block-header::before {
@@ -195,6 +196,57 @@ footer.footer .nav-footer {
   aspect-ratio: 1;
   border-radius: 50%;
   background: url("img/avatar.jpg") center / cover;
+}
+
+.home .quarto-title {
+  align-self: end;
+}
+
+.home h1.title {
+  margin: 0 0 0.18rem;
+  font-size: clamp(1.6rem, 4vw, 2.27rem);
+}
+
+.home #title-block-header .description {
+  margin: 0;
+  color: var(--bs-link-color);
+  font-size: clamp(0.84rem, 3vw, 0.95rem);
+}
+
+.home .quarto-title-meta {
+  display: none;
+}
+
+.home main > p {
+  margin-bottom: 0.82rem;
+}
+
+#recent-posts {
+  margin-top: 1.9rem;
+}
+
+#recent-posts h2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.47rem;
+  margin: 0 0 0.7rem;
+  padding: 0;
+  border: 0;
+}
+
+#recent-posts h2::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--bs-border-color);
+}
+
+#recent-posts .anchorjs-link {
+  position: absolute;
+  right: 0;
+  background: var(--bs-body-bg);
 }
 
 #recent-posts .quarto-listing {
@@ -210,13 +262,15 @@ footer.footer .nav-footer {
   display: grid;
   grid-template-columns: max-content 1fr;
   align-items: baseline;
-  column-gap: 10px;
-  margin-bottom: 0.5rem;
+  column-gap: 1.35rem;
+  padding-block: 0.24rem;
+  line-height: 1.48;
 }
 
 @media (max-width: 32rem) {
   #recent-posts li {
     grid-template-columns: 1fr;
+    margin-bottom: 0.27rem;
   }
 }
 
