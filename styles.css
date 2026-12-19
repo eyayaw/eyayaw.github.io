@@ -5,6 +5,8 @@
 
 body {
   padding: var(--page-padding);
+  font-size: 0.96rem;
+  line-height: 1.62;
 }
 
 ::selection {
@@ -18,10 +20,39 @@ mark {
 
 a {
   text-decoration: none;
+  text-underline-offset: 0.18em;
+}
+
+main p a:not(.footnote-ref, .footnote-back, .cv-link, :has(img)), main dd a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
 }
 
 a:hover {
   text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
+h1.title, main h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: normal;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h1.title {
+  font-size: clamp(1.7rem, 4vw, 2.1rem);
+  line-height: 1.16;
+}
+
+main h2 {
+  font-size: 1.4rem;
+}
+
+main blockquote {
+  border-color: var(--bs-border-color);
+  color: var(--bs-secondary-color);
+  overflow-wrap: anywhere;
 }
 
 /* ── Site chrome ────────────────────────────────────────────────────────── */
@@ -29,6 +60,47 @@ a:hover {
   /* Quarto gives the navbar a separate Bootstrap color scheme. */
   --bs-link-hover-color: inherit;
   --bs-border-color: inherit;
+  padding-block: 0.42rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.navbar-brand {
+  margin-right: 1.25rem;
+}
+
+.navbar-title {
+  color: var(--bs-heading-color);
+  font-size: 1.17rem;
+  font-weight: 700;
+  letter-spacing: -0.052em;
+}
+
+/* Draw the Ethiopic full stop (።) even when the reader has no Ethiopic font. */
+.navbar-title::after {
+  content: "";
+  display: inline-block;
+  vertical-align: 0.35em;
+  width: 0.16em;
+  height: 0.16em;
+  margin-inline: 0.22em 0.26em;
+  color: var(--bs-link-hover-color);
+  background: currentColor;
+  border-radius: 35%;
+  box-shadow: 0.26em 0, 0 0.26em, 0.26em 0.26em;
+}
+
+#quarto-header .nav-link {
+  font-size: 0.89rem;
+  padding-inline: 0.65rem;
+}
+
+.navbar .nav-link:is(.active, :hover) .menu-text {
+  text-decoration: underline 2px var(--bs-link-hover-color);
+  text-underline-offset: 0.47em;
+}
+
+.navbar a:hover {
+  text-decoration: none;
 }
 
 .navbar .quarto-color-scheme-toggle {
@@ -243,9 +315,8 @@ footer.footer .nav-footer {
   flex-basis: 100%;
 }
 
-.post h1.title {
-  font-size: clamp(1.5rem, 4vw, 1.9rem);
-  letter-spacing: -0.02em;
+.post .quarto-title-meta p a {
+  text-decoration: none;
 }
 
 .post #title-block-header .description {

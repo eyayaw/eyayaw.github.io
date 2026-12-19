@@ -14,6 +14,10 @@ $code-block-bg: $code-bg;
 /*-- scss:rules --*/
 
 @include media-breakpoint-down(md) {
+  body:not(.blog, .post) {
+    --page-padding: 2px;
+  }
+
   body.blog, body.post {
     padding-inline: 0;
   }
