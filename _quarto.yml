@@ -15,7 +15,6 @@ website:
   repo-url: https://github.com/eyayaw/eyayaw.github.io
   repo-actions: [source, edit, issue]
   twitter-card:
-    title: Eyayaw
     creator: "@eyayaw"
     card-style: summary_large_image
     site: "@eyayaw"
