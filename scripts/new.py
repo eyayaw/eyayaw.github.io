@@ -20,21 +20,18 @@ KINDS = {
 
 
 def slugify(title):
-    slug = re.sub(r"[^\w-]", "-", title.lower().strip())
-    slug = re.sub(r"-+", "-", slug)
-    return slug.strip("-")
+    return re.sub(r"\W+", "-", title.lower()).strip("-")
 
 
 def scaffold(kind, title, slug=None, when=None, project=None):
     section, template = KINDS[kind]
-    slug = slug or slugify(title)
+    # Slugifying --slug too keeps it a single directory name inside the section.
+    slug = slugify(slug or title)
+    if not slug:
+        raise SystemExit("error: slug is empty, pass one with --slug")
     # The directory name is the post's URL and its giscus comment key, so it is
     # frozen once published even if the title later changes.
-    target = (ROOT / section / slug).resolve()
-    # A --slug of "../elsewhere", "/tmp/x", or "a/b/c" would otherwise write
-    # outside the section or nest deeper than check_posts.py's */index.qmd glob reaches.
-    if target.parent != (ROOT / section) or not slug:
-        raise SystemExit(f"error: {slug!r} must be a single directory name")
+    target = ROOT / section / slug
     if target.exists():
         raise SystemExit(f"error: {target.relative_to(ROOT)} already exists")
 

@@ -42,3 +42,16 @@ class ScaffoldTests(unittest.TestCase):
                         self.assertIs(meta["draft"], True)
                         if kind == "package":
                             self.assertEqual(meta["categories"], ["package", project])
+
+    def test_slug_is_always_one_directory_in_the_section(self):
+        cases = {"../elsewhere": "elsewhere", "/tmp/x": "tmp-x", "a/b/c": "a-b-c"}
+        with (
+            TemporaryDirectory() as directory,
+            patch.object(new, "ROOT", Path(directory).resolve()),
+        ):
+            for slug, name in cases.items():
+                with self.subTest(slug=slug):
+                    qmd = new.scaffold("til", "Title", slug=slug)
+                    self.assertEqual(qmd, new.ROOT / "til" / name / "index.qmd")
+            with self.assertRaises(SystemExit):
+                new.scaffold("til", "Title", slug="..")
