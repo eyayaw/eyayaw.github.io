@@ -19,7 +19,7 @@ class CheckPostsTests(unittest.TestCase):
             "title": [False, 123, []],
             "description": [False, {}],
             "date": [123, False, [], {}],
-            "categories": [123, "r", [{"r": True}], [False]],
+            "categories": [False, 123, "r", [{"r": True}], [False]],
             "image": [123, True, [], {}],
             "image-alt": [False, None, []],
         }

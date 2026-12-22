@@ -70,67 +70,66 @@ def check(qmd, section, terms, report):
         )
         return None
 
-    def at(key):
-        return line_of(key, text) + 1  # +1 for the opening ---
+    def error(key, message):
+        report.error(path, line_of(key, text) + 1, message)  # +1 for the opening ---
+
+    def warn(key, message):
+        report.warn(path, line_of(key, text) + 1, message)
 
     draft = meta.get("draft", False)
     if not isinstance(draft, bool):
-        report.error(path, at("draft"), "draft must be a boolean")
+        error("draft", "draft must be a boolean")
         return None
     if draft:
         return meta
 
     for key in ("title", "description", "image-alt"):
         if key in meta and not isinstance(meta[key], str):
-            report.error(path, at(key), f"{key} must be a string")
+            error(key, f"{key} must be a string")
 
     for key in REQUIRED[section]:
-        value = meta.get(key)
-        if value is None or value == "" or value == []:
-            report.error(path, at(key), f"missing {key}")
+        if meta.get(key) in (None, "", []):
+            error(key, f"missing {key}")
 
     # yaml.safe_load returns a date object for a bare 2026-08-22 and a str for a
     # quoted one. The bare form is what shifts a day in feeds across timezones.
     published = meta.get("date")
     if isinstance(published, date):
-        report.error(path, at("date"), "quote the date to keep it timezone-stable")
+        error("date", "quote the date to keep it timezone-stable")
     elif isinstance(published, str):
         try:
             # Local calendar date on purpose. Comparing against UTC would call
             # a post written this evening in Amsterdam a future post.
             if date.fromisoformat(published) > date.today():  # noqa: DTZ011
-                report.error(path, at("date"), f"date {published} is in the future")
+                error("date", f"date {published} is in the future")
         except ValueError:
-            report.error(path, at("date"), f"date {published!r} is not ISO YYYY-MM-DD")
+            error("date", f"date {published!r} is not ISO YYYY-MM-DD")
     elif published is not None:
-        report.error(path, at("date"), "date must be a quoted ISO YYYY-MM-DD string")
+        error("date", "date must be a quoted ISO YYYY-MM-DD string")
 
     categories = meta.get("categories")
-    if categories is not None:
-        if not isinstance(categories, list) or any(
-            not isinstance(term, str) for term in categories
-        ):
-            report.error(path, at("categories"), "categories must be a list of strings")
-        else:
-            for term in categories:
-                if term not in terms:
-                    report.error(
-                        path,
-                        at("categories"),
-                        f"category {term!r} not in _categories.yml",
-                    )
+    if categories is None:
+        categories = []  # already reported as missing
+    if not isinstance(categories, list) or any(
+        not isinstance(term, str) for term in categories
+    ):
+        error("categories", "categories must be a list of strings")
+    else:
+        for term in categories:
+            if term not in terms:
+                error("categories", f"category {term!r} not in _categories.yml")
 
     image = meta.get("image")
     if image is None or image is False or image == "":
         if section == "posts":
-            report.warn(path, at("image"), "no preview image")
+            warn("image", "no preview image")
     elif not isinstance(image, str):
-        report.error(path, at("image"), "image must be a path string or false")
+        error("image", "image must be a path string or false")
     else:
         if not (qmd.parent / image).exists():
-            report.error(path, at("image"), f"image {image} not found")
+            error("image", f"image {image} not found")
         if "image-alt" not in meta:
-            report.warn(path, at("image"), 'no image-alt (use "" if decorative)')
+            warn("image", 'no image-alt (use "" if decorative)')
     return meta
 
 
