@@ -25,7 +25,8 @@ class CheckPostsTests(unittest.TestCase):
         }
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            (root / "_categories.yml").write_text("tech: [r]\n")
+            (root / "scripts").mkdir()
+            (root / "scripts/categories.yml").write_text("tech: [r]\n")
             broken = root / "posts/a-broken/index.qmd"
             valid = root / "posts/z-valid/index.qmd"
             broken.parent.mkdir(parents=True)

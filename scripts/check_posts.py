@@ -23,8 +23,8 @@ FRONTMATTER = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
 
 
 def vocabulary():
-    """Every category term _categories.yml allows, with its headings dropped."""
-    groups = yaml.safe_load((ROOT / "_categories.yml").read_text())
+    """Every category term categories.yml allows, with its headings dropped."""
+    groups = yaml.safe_load((ROOT / "scripts/categories.yml").read_text())
     return {term for terms in groups.values() for term in terms}
 
 
@@ -117,7 +117,7 @@ def check(qmd, section, terms, report):
     else:
         for term in categories:
             if term not in terms:
-                error("categories", f"category {term!r} not in _categories.yml")
+                error("categories", f"category {term!r} not in scripts/categories.yml")
 
     image = meta.get("image")
     if image is None or image is False or image == "":

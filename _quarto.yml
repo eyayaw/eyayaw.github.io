@@ -62,10 +62,10 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, layout.scss, juniper.scss]
-      dark: [cosmo, layout.scss, sage.scss]
+      light: [cosmo, styles/layout.scss, styles/juniper.scss]
+      dark: [cosmo, styles/layout.scss, styles/sage.scss]
     respect-user-color-scheme: true
-    css: styles.css
+    css: styles/styles.css
     toc-title: Contents
     smooth-scroll: true
     code-copy: true

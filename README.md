@@ -13,14 +13,15 @@ uv run python -m unittest tests/test_*.py
 ## Where to change things
 
 - `date-format` in `_quarto.yml` controls dates in listings and bylines.
-- `index.qmd` sets how many recent posts to show. `recent-posts.ejs` lays out each row.
+- `index.qmd` sets how many recent posts to show. `_templates/recent-posts.ejs` lays out each row.
 - `blog.qmd` and `til.qmd` each define an archive with its own category filters and RSS feed.
 - `posts/_metadata.yml` and `til/_metadata.yml` set each section's defaults. Both use
   `_templates/title-block.html` to link hashtags to their own archive. Add
   `date-modified: "YYYY-MM-DD"` to a post to show both dates.
-- `juniper.scss` and `sage.scss` set the light and dark colors. Quarto follows the system setting
-  until the reader switches modes in the navbar.
-- `styles.css` styles both modes. `layout.scss` sets the shared defaults, grid, and breakpoints.
+- `styles/juniper.scss` and `styles/sage.scss` set the light and dark colors. Quarto follows the
+  system setting until the reader switches modes in the navbar.
+- `styles/styles.css` styles both modes. `styles/layout.scss` sets the shared defaults, grid, and
+  breakpoints.
 
 Run `quarto preview` to check a change locally. Run `quarto render` to rebuild the whole site.
 
@@ -41,7 +42,7 @@ listing:
     categories: "package"
 ```
 
-`_categories.yml` is read only by `check_posts.py`, to catch a category typo before it becomes a real category.
+`scripts/categories.yml` is read only by `check_posts.py`, to catch a category typo before it becomes a real category.
 
 `check_posts.py` ignores drafts. Errors set the exit code, warnings don't.
 
