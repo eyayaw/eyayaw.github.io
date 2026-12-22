@@ -18,7 +18,7 @@ Hi there, this is Eyayaw Beze (እያያው ተካ).
 ::: about-heading
 ## About Me
 
-[CV](cv.qmd)
+[CV](/assets/cv.pdf)
 :::
 
 ::: bio-text
@@ -45,7 +45,7 @@ taught undergrad economics courses.
 
 I did my Ph.D. in Urban Economics at [RGS
 Econ](https://www.rgs-econ.org/), based at the [University of
-Duisburg-Essen]({{< var ude-url >}}). See my [CV](cv.qmd) for the details.
+Duisburg-Essen]({{< var ude-url >}}). See my [CV](/assets/cv.pdf) for the details.
 
 I love data generation, through web scraping, api hacking, etc. If you want to collaborate on a project, feel free to reach out.
 

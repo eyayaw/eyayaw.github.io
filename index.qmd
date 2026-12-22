@@ -32,7 +32,7 @@ An avid fan of oss, particularly of
 
 ⚽ A Proud [Manchester]{.mufc} United fan [since 2005!]{.text-nowrap}
 
-[More about me](about.qmd) · [CV](cv.qmd)
+[More about me](about.qmd) · [CV](/assets/cv.pdf)
 
 ## Recent Posts
 

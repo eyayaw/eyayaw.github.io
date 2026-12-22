@@ -1,6 +1,6 @@
 ---
 title: Research
-subtitle: "[CV](cv.qmd)"
+subtitle: "[CV](/assets/cv.pdf)"
 body-classes: research
 ---
 

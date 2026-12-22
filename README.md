@@ -19,6 +19,8 @@ uv run python -m unittest tests/test_*.py
   `_templates/title-block.html` to link hashtags to their own archive. Add
   `date-modified: "YYYY-MM-DD"` to a post to show both dates.
 - `assets/` holds the site's images and styles. A post's own files go in `<slug>/assets/`.
+- To update the CV, overwrite `assets/cv.pdf`. It's public, so leave out the phone number and
+  references.
 - `juniper.scss` and `sage.scss` in `assets/styles/` set the light and dark colors. Quarto follows
   the system setting until the reader switches modes in the navbar.
 - `styles.css` there styles both modes. `layout.scss` sets the shared defaults, grid, and
