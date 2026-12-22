@@ -20,7 +20,9 @@ KINDS = {
 
 
 def slugify(title):
-    return re.sub(r"\W+", "-", title.lower()).strip("-")
+    # Drop straight and curly apostrophes so "Don't" gives dont, not don-t.
+    title = re.sub(r"['\u2019]", "", title.lower())
+    return re.sub(r"\W+", "-", title).strip("-")
 
 
 def scaffold(kind, title, slug=None, when=None, project=None):

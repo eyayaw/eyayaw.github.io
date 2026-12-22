@@ -43,6 +43,11 @@ class ScaffoldTests(unittest.TestCase):
                         if kind == "package":
                             self.assertEqual(meta["categories"], ["package", project])
 
+    def test_slugify_drops_apostrophes(self):
+        for title in ("Don't use R's `attach`", "Don\u2019t use R\u2019s `attach`"):
+            with self.subTest(title=title):
+                self.assertEqual(new.slugify(title), "dont-use-rs-attach")
+
     def test_slug_is_always_one_directory_in_the_section(self):
         cases = {"../elsewhere": "elsewhere", "/tmp/x": "tmp-x", "a/b/c": "a-b-c"}
         with (
