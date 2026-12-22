@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Eyayaw Beze</title>
-<link>https://eyayaw.github.io/blog.html</link>
-<atom:link href="https://eyayaw.github.io/blog.xml" rel="self" type="application/rss+xml"/>
+<link>https://eyayaw.com/blog.html</link>
+<atom:link href="https://eyayaw.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Eyayaw Beze&#39;s personal website</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 06 Sep 2026 22:00:00 GMT</lastBuildDate>
 <item>
   <title>jobrake for the job</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/jobrake-for-the-job/</link>
+  <link>https://eyayaw.com/posts/jobrake-for-the-job/</link>
   <description><![CDATA[ 
 
 
@@ -1353,14 +1353,14 @@ font-style: inherit;">"amsterdam"</span></span></code></pre></div></div>
   <category>jobrake</category>
   <category>python</category>
   <category>cli</category>
-  <guid>https://eyayaw.github.io/posts/jobrake-for-the-job/</guid>
+  <guid>https://eyayaw.com/posts/jobrake-for-the-job/</guid>
   <pubDate>Sun, 06 Sep 2026 22:00:00 GMT</pubDate>
-  <media:content url="https://eyayaw.github.io/posts/jobrake-for-the-job/assets/cover.png" medium="image" type="image/png" height="76" width="144"/>
+  <media:content url="https://eyayaw.com/posts/jobrake-for-the-job/assets/cover.png" medium="image" type="image/png" height="76" width="144"/>
 </item>
 <item>
   <title>Reproducible research workflows</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/reproducible-research-workflows/</link>
+  <link>https://eyayaw.com/posts/reproducible-research-workflows/</link>
   <description><![CDATA[ 
 
 
@@ -1444,13 +1444,13 @@ Dissertation chapters: <a href="https://github.com/eyayaw/housing-supply-elastic
   <category>talk</category>
   <category>r</category>
   <category>python</category>
-  <guid>https://eyayaw.github.io/posts/reproducible-research-workflows/</guid>
+  <guid>https://eyayaw.com/posts/reproducible-research-workflows/</guid>
   <pubDate>Wed, 28 Jan 2026 23:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Underwhelmed by stats::reshape</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/underwhelmed-by-stats-reshape/</link>
+  <link>https://eyayaw.com/posts/underwhelmed-by-stats-reshape/</link>
   <description><![CDATA[ 
 
 
@@ -2916,13 +2916,13 @@ font-style: inherit;">EOF</span></span></code></pre></div></div>
   <category>tidyverse</category>
   <category>rdatatable</category>
   <category>duckdb</category>
-  <guid>https://eyayaw.github.io/posts/underwhelmed-by-stats-reshape/</guid>
+  <guid>https://eyayaw.com/posts/underwhelmed-by-stats-reshape/</guid>
   <pubDate>Mon, 11 Aug 2025 22:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Leveraging Gen AI</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/leveraging-genai/</link>
+  <link>https://eyayaw.com/posts/leveraging-genai/</link>
   <description><![CDATA[ 
 
 
@@ -2958,13 +2958,13 @@ Note
  ]]></description>
   <category>talk</category>
   <category>python</category>
-  <guid>https://eyayaw.github.io/posts/leveraging-genai/</guid>
+  <guid>https://eyayaw.com/posts/leveraging-genai/</guid>
   <pubDate>Sat, 12 Jul 2025 22:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Setting up a new Mac</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/setting-up-a-new-mac/</link>
+  <link>https://eyayaw.com/posts/setting-up-a-new-mac/</link>
   <description><![CDATA[ 
 
 
@@ -2978,7 +2978,7 @@ Note
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://eyayaw.github.io/posts/setting-up-a-new-mac/mac-mini-closeup2.jpg" class="img-fluid figure-img"></p>
+<p><img src="https://eyayaw.com/posts/setting-up-a-new-mac/mac-mini-closeup2.jpg" class="img-fluid figure-img"></p>
 <figcaption>The new Mac Mini</figcaption>
 </figure>
 </div>
@@ -2986,7 +2986,7 @@ Note
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://eyayaw.github.io/posts/setting-up-a-new-mac/welcome-to-mac.jpg" class="img-fluid figure-img"></p>
+<p><img src="https://eyayaw.com/posts/setting-up-a-new-mac/welcome-to-mac.jpg" class="img-fluid figure-img"></p>
 <figcaption>Initial setup process completed, ready to hit <code>./bootstrap.sh</code></figcaption>
 </figure>
 </div>
@@ -3319,7 +3319,7 @@ background-color: null;
 font-style: inherit;">${HOME}</span> zsh ghostty karabiner git tmux zed R rstudio</span></code></pre></div></div>
 <div id="screenshot-stow-in-action" class="quarto-figure quarto-figure-center anchored">
 <figure class="figure">
-<p><img src="https://eyayaw.github.io/posts/setting-up-a-new-mac/screenshot-dotfiles-symlinks-1.png" class="img-fluid figure-img"></p>
+<p><img src="https://eyayaw.com/posts/setting-up-a-new-mac/screenshot-dotfiles-symlinks-1.png" class="img-fluid figure-img"></p>
 <figcaption>Symlinked dotfiles<br><em>This screenshot shows Stow in action, where configs in my home directory (left side) are pointing to their actual location in my dotfiles directory (right side)</em>.</figcaption>
 </figure>
 </div>
@@ -3696,14 +3696,14 @@ font-style: inherit;">"UTF-8"</span></span></code></pre></div></div>
   <category>macos</category>
   <category>config</category>
   <category>cli</category>
-  <guid>https://eyayaw.github.io/posts/setting-up-a-new-mac/</guid>
+  <guid>https://eyayaw.com/posts/setting-up-a-new-mac/</guid>
   <pubDate>Thu, 24 Apr 2025 22:00:00 GMT</pubDate>
-  <media:content url="https://eyayaw.github.io/posts/setting-up-a-new-mac/welcome-to-mac.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+  <media:content url="https://eyayaw.com/posts/setting-up-a-new-mac/welcome-to-mac.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>Base R</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/base-r/</link>
+  <link>https://eyayaw.com/posts/base-r/</link>
   <description><![CDATA[ 
 
 
@@ -3961,14 +3961,14 @@ font-style: inherit;">"base"</span>, default_pkgs))</span></code></pre></div></d
 </section></div> ]]></description>
   <category>r</category>
   <category>base-r</category>
-  <guid>https://eyayaw.github.io/posts/base-r/</guid>
+  <guid>https://eyayaw.com/posts/base-r/</guid>
   <pubDate>Sun, 06 Apr 2025 22:00:00 GMT</pubDate>
-  <media:content url="https://eyayaw.github.io/posts/base-r/base-r.svg" medium="image" type="image/svg+xml"/>
+  <media:content url="https://eyayaw.com/posts/base-r/base-r.svg" medium="image" type="image/svg+xml"/>
 </item>
 <item>
   <title>Welcome to my Blog</title>
   <dc:creator>Eyayaw Beze</dc:creator>
-  <link>https://eyayaw.github.io/posts/welcome-to-my-blog/</link>
+  <link>https://eyayaw.com/posts/welcome-to-my-blog/</link>
   <description><![CDATA[ 
 
 
@@ -3976,16 +3976,16 @@ font-style: inherit;">"base"</span>, default_pkgs))</span></code></pre></div></d
 
 
 <p>This is the first post in my blog. Welcome!</p>
-<p><img src="https://eyayaw.github.io/posts/welcome-to-my-blog/thumbnail.jpg" class="img-fluid"></p>
+<p><img src="https://eyayaw.com/posts/welcome-to-my-blog/thumbnail.jpg" class="img-fluid"></p>
 <p>I will blog about what I have learned in my <code>R</code> and <code>Python</code> journey. Stay tuned!</p>
 
 
 
  ]]></description>
   <category>meta</category>
-  <guid>https://eyayaw.github.io/posts/welcome-to-my-blog/</guid>
+  <guid>https://eyayaw.com/posts/welcome-to-my-blog/</guid>
   <pubDate>Sat, 30 Jul 2022 22:00:00 GMT</pubDate>
-  <media:content url="https://eyayaw.github.io/posts/welcome-to-my-blog/thumbnail.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+  <media:content url="https://eyayaw.com/posts/welcome-to-my-blog/thumbnail.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 </channel>
 </rss>

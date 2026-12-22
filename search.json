@@ -147,13 +147,6 @@
     "text": "Recent Posts\n\n\n\nSep 07, 2026 jobrake for the job\n\n\nJan 29, 2026 Reproducible research workflows\n\n\nAug 12, 2025 Underwhelmed by stats::reshape\n\n\nJul 13, 2025 Leveraging Gen AI\n\n\nApr 25, 2025 Setting up a new Mac\n\n\nApr 07, 2025 Base R\n\n\nJul 31, 2022 Welcome to my Blog\n\n\nNo matching items"
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Posts",
-    "section": "",
-    "text": "Posts\n\n\nPosts Today I Learned  RSS\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\njobrake for the job\n\n\n\nA simple CLI tool & Python package for raking job postings off LinkedIn & Indeed\n\n\n\n\n\n\nSep 07, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible research workflows\n\n\n\nSlides from a talk at AMS Institute on research workflows: project organization, version control, dependency management, and literate programming\n\n\n\n\n\n\nJan 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nUnderwhelmed by stats::reshape\n\n\n\nBase R’s pivoting function is useful and underrated, and also slow and awkward next to data.table, tidyr, and DuckDB\n\n\n\n\n\n\nAug 12, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nLeveraging Gen AI\n\n\n\nSlides from a talk at an Ethiopian community gathering in Wageningen, on what LLMs can do beyond typing into the chat box\n\n\n\n\n\n\nJul 13, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nSetting up a new Mac\n\n\n\nAutomating a machine from scratch with Homebrew, GNU Stow for dotfiles, and macOS defaults\n\n\n\n\n\n\nApr 25, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nBase R\n\n\n\nWhat people actually mean by base R, and why it covers far more than the {base} package\n\n\n\n\n\n\nApr 07, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to my Blog\n\n\n\nFirst post. I’ll write about what I pick up along the way in R and Python\n\n\n\n\n\n\nJul 31, 2022\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "about.html#about-me",
     "href": "about.html#about-me",
     "title": "Eyayaw Beze",
@@ -161,11 +154,11 @@
     "text": "About Me\nCV"
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Eyayaw Beze",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Posts",
     "section": "",
-    "text": "Summary\nEyayaw Beze  Full CV\nPh.D. in Economics\nUrban Economics | Housing Markets | Data Science |  and  enthusiast\n\n\n\n\n\n\nI am interested in applying data science, statistics, econometrics, and machine learning to urban economics, with a focus on housing markets and geospatial analysis. My expertise includes handling large datasets, data cleaning, visualization, and analysis. I am proficient in R, Python, and SQL.\n\n\n\n\n\n\nWork Experience\n\nScientific researcher at the Chair of Economics, University of Duisburg-Essen\nIntern and RA at IOS Regensburg\nLecturer at Jimma University\n\n\n\nEducation\n\nPh.D. in Economics, Ruhr Graduate School in Economics\nMA in Comparative Local Development, University of {Corvinus, Regensburg, Trento, Lijubljana}\nMA in Development Policy, KDI School of Public Policy and Management\nBA in Economics, Bahir Dar University\n\n\n\nDissertation\nTitle: Essays on Housing Supply and the Monocentric City Model\n\n\nTesting the Gradient Predictions of the Monocentric City Model in Addis Ababa \nThe impact of COVID-19 on real estate markets in Germany. \nGeographic Constraints and the Housing Supply Elasticity in Germany. \n\n\n\nSkills\n\nR, Python, SQL, Stata, Zsh, Git, GIS, LaTeX/Quarto/Markdown, Shiny\n\n\n\nInterests\n\nData, web scraping, football"
+    "text": "Posts\n\n\nPosts Today I Learned  RSS\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\njobrake for the job\n\n\n\nA simple CLI tool & Python package for raking job postings off LinkedIn & Indeed\n\n\n\n\n\n\nSep 07, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible research workflows\n\n\n\nSlides from a talk at AMS Institute on research workflows: project organization, version control, dependency management, and literate programming\n\n\n\n\n\n\nJan 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nUnderwhelmed by stats::reshape\n\n\n\nBase R’s pivoting function is useful and underrated, and also slow and awkward next to data.table, tidyr, and DuckDB\n\n\n\n\n\n\nAug 12, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nLeveraging Gen AI\n\n\n\nSlides from a talk at an Ethiopian community gathering in Wageningen, on what LLMs can do beyond typing into the chat box\n\n\n\n\n\n\nJul 13, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nSetting up a new Mac\n\n\n\nAutomating a machine from scratch with Homebrew, GNU Stow for dotfiles, and macOS defaults\n\n\n\n\n\n\nApr 25, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nBase R\n\n\n\nWhat people actually mean by base R, and why it covers far more than the {base} package\n\n\n\n\n\n\nApr 07, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to my Blog\n\n\n\nFirst post. I’ll write about what I pick up along the way in R and Python\n\n\n\n\n\n\nJul 31, 2022\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "my-setup.html",
