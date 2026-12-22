@@ -47,6 +47,12 @@ I did my Ph.D. in Urban Economics at [RGS
 Econ](https://www.rgs-econ.org/), based at the [University of
 Duisburg-Essen]({{< var ude-url >}}). See my [CV](/assets/cv.pdf) for the details.
 
+Until August 2026, I was a postdoc at Wageningen University and a
+research fellow at the [AMS Institute](https://www.ams-institute.org/)
+in Amsterdam, where I worked on measuring the city's policy ideals with
+data. I'm now looking for my next role, in research or data science,
+ideally around housing and cities.
+
 I love data generation, through web scraping, api hacking, etc. If you want to collaborate on a project, feel free to reach out.
 
 I would be happy to grab a coffee or a beer (Pils oder Blonde?) if you're around town.
