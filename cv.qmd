@@ -3,7 +3,7 @@
 
 **Eyayaw Beze** [<i class="bi bi-file-text" aria-hidden="true"></i> Full CV]({{< var cv-url >}}){.btn .btn-primary .btn-sm}\
 **Ph.D. in Economics**\
-**Urban Economics \| Housing Markets \| Data Science \| <img src="/img/icons/r.svg" alt="R" class="inline-icon"/> and <img src="/img/icons/python.svg" alt="Python" class="inline-icon"/> enthusiast**
+**Urban Economics \| Housing Markets \| Data Science \| <img src="/assets/img/icons/r.svg" alt="R" class="inline-icon"/> and <img src="/assets/img/icons/python.svg" alt="Python" class="inline-icon"/> enthusiast**
 
 ::: callout
 I am interested in applying data science, statistics, econometrics, and machine learning to urban economics, with a focus on housing markets and geospatial analysis. My expertise includes handling large datasets, data cleaning, visualization, and analysis. I am proficient in R, Python, and SQL.

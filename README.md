@@ -18,9 +18,10 @@ uv run python -m unittest tests/test_*.py
 - `posts/_metadata.yml` and `til/_metadata.yml` set each section's defaults. Both use
   `_templates/title-block.html` to link hashtags to their own archive. Add
   `date-modified: "YYYY-MM-DD"` to a post to show both dates.
-- `styles/juniper.scss` and `styles/sage.scss` set the light and dark colors. Quarto follows the
-  system setting until the reader switches modes in the navbar.
-- `styles/styles.css` styles both modes. `styles/layout.scss` sets the shared defaults, grid, and
+- `assets/` holds the site's images and styles. A post's own files go in `<slug>/assets/`.
+- `juniper.scss` and `sage.scss` in `assets/styles/` set the light and dark colors. Quarto follows
+  the system setting until the reader switches modes in the navbar.
+- `styles.css` there styles both modes. `layout.scss` sets the shared defaults, grid, and
   breakpoints.
 
 Run `quarto preview` to check a change locally. Run `quarto render` to rebuild the whole site.

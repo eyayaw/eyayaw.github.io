@@ -27,7 +27,7 @@ website:
     card-style: summary_large_image
     site: "@eyayaw"
   open-graph: true
-  favicon: /img/favicon.jpg
+  favicon: /assets/img/favicon.jpg
   google-analytics: "G-0MBR68SHL8"
   navbar:
     title: eyayaw
@@ -56,16 +56,16 @@ website:
       []({{< var bluesky >}}){.bi .bi-bluesky aria-label="Bluesky"}
     right: >-
       <span class="site-credit">Made with <i class="bi bi-heart-fill" role="img" aria-label="love"></i>
-      + <a href="https://r-project.org"><img src="/img/icons/r.svg" alt="R"></a>
-      + <a href="https://quarto.org"><img src="/img/icons/quarto.png" alt=""> Quarto</a></span>
+      + <a href="https://r-project.org"><img src="/assets/img/icons/r.svg" alt="R"></a>
+      + <a href="https://quarto.org"><img src="/assets/img/icons/quarto.png" alt=""> Quarto</a></span>
 
 format:
   html:
     theme:
-      light: [cosmo, styles/layout.scss, styles/juniper.scss]
-      dark: [cosmo, styles/layout.scss, styles/sage.scss]
+      light: [cosmo, assets/styles/layout.scss, assets/styles/juniper.scss]
+      dark: [cosmo, assets/styles/layout.scss, assets/styles/sage.scss]
     respect-user-color-scheme: true
-    css: styles/styles.css
+    css: assets/styles/styles.css
     toc-title: Contents
     smooth-scroll: true
     code-copy: true

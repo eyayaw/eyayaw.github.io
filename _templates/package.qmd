@@ -3,7 +3,7 @@ title: ${TITLE}
 description: ""
 date: "${DATE}"
 categories: [package, ${PROJECT}]
-image: thumbnail.png
+image: assets/thumbnail.png
 image-alt: ""
 draft: true
 execute:

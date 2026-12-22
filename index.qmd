@@ -1,7 +1,7 @@
 ---
 pagetitle: "Eyayaw Beze"
 description: "Urban economist and data enthusiast."
-image: /img/avatar.jpg
+image: /assets/img/avatar.jpg
 listing:
   id: recent-posts
   contents: posts
@@ -26,9 +26,9 @@ I share thoughts and insights about academic life, research workflows, and
 [I swing around 🇳🇱 & 🇩🇪.]{.text-nowrap}
 
 An avid fan of oss, particularly of
-[![R](/img/icons/r.svg){.inline-icon},
-![Python](/img/icons/python.svg){.inline-icon}, &
-![DuckDB](/img/icons/DuckDB_icon-lightmode.svg){.inline-icon}.]{.text-nowrap}
+[![R](/assets/img/icons/r.svg){.inline-icon},
+![Python](/assets/img/icons/python.svg){.inline-icon}, &
+![DuckDB](/assets/img/icons/DuckDB_icon-lightmode.svg){.inline-icon}.]{.text-nowrap}
 
 ⚽ A Proud [Manchester]{.mufc} United fan [since 2005!]{.text-nowrap}
 
